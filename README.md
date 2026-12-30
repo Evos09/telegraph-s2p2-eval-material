@@ -12,10 +12,10 @@
 |---|---:|
 | Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 8` verified rows each) | **25** |
-| Verified `preference_pair` rows (registered batches / total incl. pilots) | **251 / 260** |
-| **Total live-verified Evaluation Pool rows** | **309** |
-| **Official signed Hackathon `EVAL` submissions** | **74** |
+| Registered judgment `preference_pair` intents (`>= 7` verified rows each) | **27** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **272 / 281** |
+| **Total live-verified Evaluation Pool rows** | **330** |
+| **Official signed Hackathon `EVAL` submissions** | **76** |
 
 ## Reproduce & Verify Live (1 Command)
 
@@ -86,7 +86,7 @@ python verify_live.py --check-apis
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Verified Judgment Preference-Pair Batches (25 Intents, 251 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (27 Intents, 272 Registered Rows)
 
 | Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
@@ -115,3 +115,5 @@ python verify_live.py --check-apis
 | `FRAUD_DETECTION_GENERAL` | 7 | `a81c9bd708e5...` | `eda99ba8-30ba-46e0-9902-dabf63bcb7fd` | stablecoin, exchange, business-commerce |
 | `TEXT_GENERATION_GENERAL` | 10 | `e5cad42e02fb...` | `bc9f4c8d-ff4b-4d4d-b16b-f3e6db821174` | consumer-platform, personal-agent |
 | `CHAT_COMPLETION_GENERAL` | 10 | `9209f27dc6c0...` | `41c9bb41-e4ed-43ff-a649-a8ecc3578a93` | personal-agent, consumer-platform, science-engineering |
+| `FACT_CHECK_GENERAL` | 11 | `37a737c8868d...` | `fbc0fcfc-4846-4d9d-9f5c-ff4427318df1` | consumer-platform, science-engineering, healthcare-life-sciences |
+| `TEXT_CLASSIFICATION_GENERAL` | 10 | `2f9ae6e1b6d9...` | `87b0669a-5156-49f8-829c-e4edd57046ac` | consumer-platform, business-commerce |

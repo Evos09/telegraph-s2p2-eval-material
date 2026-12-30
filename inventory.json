@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:14:44Z",
+  "generated_at_utc": "2026-12-30T17:18:02Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 25,
-    "judgment_admitted_rows_registered_intents": 251,
-    "judgment_admitted_rows_total": 260,
-    "total_admitted_evalpool_rows": 309,
-    "total_hackathon_eval_submissions": 74
+    "judgment_registered_intents": 27,
+    "judgment_admitted_rows_registered_intents": 272,
+    "judgment_admitted_rows_total": 281,
+    "total_admitted_evalpool_rows": 330,
+    "total_hackathon_eval_submissions": 76
   },
   "truth_sources": [
     {
@@ -1167,6 +1167,52 @@
         "2fdc27ff62cda3d69f6397be03d79dff7632ada2aff92ef4a1dc99b7204e3cd3",
         "47911bc6c35010bb81516b5539ea321dc79225059f76fd960d6a01fe688ed6ef",
         "92c7574f5159d9b7e43a3ea838f2b8a5fd20cabea6baff3a00570a838b264b27"
+      ]
+    },
+    {
+      "intent_id": "FACT_CHECK_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "37a737c8868d1636df856f92fa95cab3669e50366791dc9d8ebeb4324a37e344",
+      "submission_id": "fbc0fcfc-4846-4d9d-9f5c-ff4427318df1",
+      "missions": [
+        "consumer-platform",
+        "science-engineering",
+        "healthcare-life-sciences"
+      ],
+      "row_hashes": [
+        "37a737c8868d1636df856f92fa95cab3669e50366791dc9d8ebeb4324a37e344",
+        "cee576b78d99d1b8d424eff202ccd5314a4982846535dea6a3764ee1afb4c239",
+        "6579feb406c4c5776120f24b4efb6441121dd284f2f0fe8d0cceaa5d47c367bc",
+        "765610b852ad0926ecd5bd620bc4d542599dcaa99ca9de2b70a5f82687909d28",
+        "4f87be75a5133a74b770864f51753b820f62b03971cd3b4b6bdfb2c9506a35dc",
+        "fc0fed8e42861ba9dcf753f6066696656427bd7069920c16b4ad756a4e742ec1",
+        "afd8d071758aa317cbcb9218a788e6e33360244d2ca405fc0897d65914d09d57",
+        "131520678ed8450c8012847544fc3f50795cb73cd29be1f52d8cd860e6525559",
+        "8109e536b59f8dc065d31738acec5df243cb84b4be17b4c1fd39554c9f0a6c7e",
+        "64de4833090117d54c94f5b075006460a78962c6d28b434e38d2df06801ea345",
+        "562c38679072aaa4089d32cc535ac9b8e89cccfa3660f2d22d666a6a0dc9b305"
+      ]
+    },
+    {
+      "intent_id": "TEXT_CLASSIFICATION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "2f9ae6e1b6d907eb91467370415b11e37c49fd9f065b716acc5580ed788057ac",
+      "submission_id": "87b0669a-5156-49f8-829c-e4edd57046ac",
+      "missions": [
+        "consumer-platform",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "2f9ae6e1b6d907eb91467370415b11e37c49fd9f065b716acc5580ed788057ac",
+        "65125da5bdaf6e66bdeeb5fe268eebccef16f51f1d0c919fcbacaf83be13a597",
+        "1809d618d2c8c924a17ae594b0d9efd3fa906bd20b3b11c1e4bfe3c297eef93b",
+        "bee256918bd1b71424627208b4cdf1cea13108973ffc6dd1ed7f32c8b63ddb32",
+        "fad1f3dec6858bc5660682e188ee84006c930f5c2e0128e8fb857b6a34472fc8",
+        "01784dc510e53496be7613ad7c1abc18d8c8d453e5527aedf63475feedb36ff5",
+        "2731e7e825848bde0348ff5e2372618580d29115889f2ea8987796fc4fc7eefb",
+        "6daaf7ebc3d8d10076cfebd01b19501e40bb1c621fb34cbc21d4170865b9f4c0",
+        "ef92fd0f6121a4efa4695835d91d23721b66e4d9f3b18d7a98c641326816c6f6",
+        "4e7989cb82812b015877d658ce715aaadc00d5e0c3069e04c20d9b4d05190b5c"
       ]
     }
   ],
