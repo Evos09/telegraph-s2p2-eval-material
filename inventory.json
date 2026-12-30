@@ -1,0 +1,897 @@
+{
+  "season": "Season II Part 2",
+  "track": "Evaluation Pool Material (EVAL)",
+  "submitter_wallet": "0xeDD64Ad1AB5310f17036b033e938D1133f35CbC0",
+  "github_handle": "Evos09",
+  "network": "eip155:11155111",
+  "node": "https://devnode.telegraphprotocol.com",
+  "generated_at_utc": "2026-12-30T14:00:38Z",
+  "totals": {
+    "truth_sources_admitted_and_registered": 49,
+    "intents_unlocked_2_to_3": 13,
+    "judgment_registered_intents": 12,
+    "judgment_admitted_rows_registered_intents": 123,
+    "judgment_admitted_rows_total": 132,
+    "total_admitted_evalpool_rows": 181,
+    "total_hackathon_eval_submissions": 61
+  },
+  "truth_sources": [
+    {
+      "intent_id": "STOCK_PRICE_ASX_EQUITY",
+      "provider": "Yahoo Finance ASX Chart API",
+      "test_url": "https://query1.finance.yahoo.com/v8/finance/chart/BHP.AX?interval=1d&range=1d",
+      "row_hash": "b1e87b71144ad6d54c230a3c15437a2bba04853a7142e22e85413351a11b9e26",
+      "submission_id": "de431a16-67b1-4323-9837-079c8bb9cf37",
+      "missions": [
+        "exchange",
+        "institutional-markets"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "PORT_SCAN_AUDIT_GENERAL",
+      "provider": null,
+      "test_url": "https://internetdb.shodan.io/1.1.1.1",
+      "row_hash": "f695bfe59af3a2f31049231c8571efb0e054174c5e8b288ed3a911321f92214e",
+      "submission_id": "999b36b0-88e6-4ae1-8922-e0faa51ebf06",
+      "missions": [
+        "model-economy",
+        "autonomous-systems"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "THREAT_IP_REPUTATION_GENERAL",
+      "provider": null,
+      "test_url": "https://api.stopforumspam.org/api?json&ip=8.8.8.8",
+      "row_hash": "8b3b6aae894ed6db23ef90f1fd63507d644416e98326c1d7a859877e2b801a72",
+      "submission_id": "4138b56b-e81f-490d-8652-c3aa671763d8",
+      "missions": [
+        "stablecoin",
+        "exchange"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "API_HEALTH_CHECK_GENERAL",
+      "provider": null,
+      "test_url": "https://www.githubstatus.com/api/v2/components.json",
+      "row_hash": "72fccfb7b67ff2b703eb581b5796ae2c3cac04ac3370bbab6962959b0986b328",
+      "submission_id": "5c62e2cb-8702-4867-8f92-be7ed10b9fd2",
+      "missions": [
+        "consumer-automation",
+        "autonomous-systems"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "SERVER_UPTIME_MONITOR_GENERAL",
+      "provider": null,
+      "test_url": "https://www.cloudflarestatus.com/api/v2/summary.json",
+      "row_hash": "0e9bbbb660b454d21ff38d9e17b12434df7bcef214aa7736cf7dcdba2dce8f13",
+      "submission_id": "fbc7aa26-3f98-4910-aec1-36853bf7dfd2",
+      "missions": [
+        "consumer-automation",
+        "mining-and-power"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "STORM_ALERT_GENERAL",
+      "provider": null,
+      "test_url": "https://eonet.gsfc.nasa.gov/api/v3/events?status=open&category=severeStorms&limit=5",
+      "row_hash": "7d587d94ea143f7917c7b69302d858f934c4e1ddb01395cf744c39d381d9d850",
+      "submission_id": "aaa04126-495b-4e1e-8e6b-2010727c13e1",
+      "missions": [
+        "resources-and-agriculture",
+        "autonomous-systems"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "CRYPTO_TRANSFER_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://api.blockcypher.com/v1/eth/main/txs/5c504ed432cb51138bcf09aa5e8a410dd4a1e204ef84bfed1be16dfba1b22060",
+      "row_hash": "4229a771f55766d2e12d0e807df0c9d74b5ffc5bd9658600e1a97d255f8d74a0",
+      "submission_id": "a6c2d82e-32f3-4b95-9f8b-75208d15c767",
+      "missions": [
+        "web3-defi",
+        "exchange"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://scan.layerzero-api.com/v1/messages/tx/0xdb1554136d1a8062694cd9b483d9e810d098e5e33e25ae9a73318e0444bb78a6",
+      "row_hash": "c236a6b4b3fbdc68b547198b82eab57cad4c8eac3912659db7d2f59062a99522",
+      "submission_id": "5477ff9c-7284-46e7-a034-9b9de240095f",
+      "missions": [
+        "stablecoin",
+        "web3-defi"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "RESEARCH_QUERY_GENERAL",
+      "provider": null,
+      "test_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&query=CRISPR&pageSize=3",
+      "row_hash": "e20fd812a1d1ee1e8cce758a27d486a84de60456e530099a47892b1ef714a0dd",
+      "submission_id": "0f9707b1-5578-4a36-acdd-4c110876e435",
+      "missions": [
+        "science-engineering",
+        "healthcare-life-sciences"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "FACT_CHECK_GENERAL",
+      "provider": null,
+      "test_url": "https://lookup.dbpedia.org/api/search?format=json&query=Caffeine&maxResults=3",
+      "row_hash": "562c38679072aaa4089d32cc535ac9b8e89cccfa3660f2d22d666a6a0dc9b305",
+      "submission_id": "d69c553d-4961-4a8f-b542-3579ce8c6d92",
+      "missions": [
+        "consumer-platform",
+        "science-engineering"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+      "provider": null,
+      "test_url": "https://api.manifold.markets/v0/search-markets?term=election&limit=3",
+      "row_hash": "63d146857b1d76511ebf66abb6c9b7c21a9f04377fb3326cf68fb6f89a89606b",
+      "submission_id": "aaa202bb-1137-4c00-8c1f-e0d187ddc316",
+      "missions": [
+        "web3-defi",
+        "institutional-markets"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+      "provider": null,
+      "test_url": "https://api.gleif.org/api/v1/lei-records?filter[entity.legalName]=Apple&page[size]=3",
+      "row_hash": "0533a57ba358cb976fd4c951edf629067e7ea01a87966e113fd484af7f6d6d2d",
+      "submission_id": "9fb3a853-772a-4f59-8886-55f7ce404566",
+      "missions": [
+        "institutional-markets",
+        "business-commerce"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "CODE_PATCH_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://api.github.com/repos/ethereum/go-ethereum/actions/runs?per_page=3",
+      "row_hash": "1997de241a8ffa26b3980823199fe3e7c26ce0bf7dcca572e91daa52f8e3cf08",
+      "submission_id": "a6f847d1-15f2-4d40-bddc-a5d54ce8beb2",
+      "missions": [
+        "model-economy",
+        "science-engineering"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "PAYMENT_METHOD_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://openiban.com/validate/DE89370400440532013000?getBIC=true&validateBankCode=true",
+      "row_hash": "1c908269516ee97e2c7378a1fca6165b598f01b5825f68975f50213c2ff65bb1",
+      "submission_id": "8480df9a-abb1-4909-a7e6-d6f6a256b07d",
+      "missions": [
+        "stablecoin",
+        "business-commerce"
+      ],
+      "tier": "ts_sub_2_unlock"
+    },
+    {
+      "intent_id": "NEWS_SEARCH_GENERAL",
+      "provider": null,
+      "test_url": "https://hn.algolia.com/api/v1/search?query=ethereum&hitsPerPage=3",
+      "row_hash": "fc77f6ddb1c7fb5a49803647fbbdc3f16afd82a0b7688894d9339ea7e8d8872e",
+      "submission_id": "28d6675d-9c9c-4f58-9910-8ab3fd7765df",
+      "missions": [
+        "business-commerce",
+        "conflict-intelligence"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "NEWS_HEADLINES_GENERAL",
+      "provider": null,
+      "test_url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=5",
+      "row_hash": "6158d86b1660ffa61a46da9350c37442c9b31764380af2b1fe6b89680df1771f",
+      "submission_id": "b41f7e7a-ddb0-4d20-8b3c-5ca13f807707",
+      "missions": [
+        "consumer-platform",
+        "business-commerce"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "TRANSACTION_RISK_GENERAL",
+      "provider": null,
+      "test_url": "https://api.gopluslabs.io/api/v1/address_security/0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045?chain_id=1",
+      "row_hash": "7fb413b3e7e1d2067a1137758faf07a649dda0397e67b02046a42fe4b8b9fc1f",
+      "submission_id": "edb77fad-824a-497e-8706-fe946dbb51b0",
+      "missions": [
+        "stablecoin",
+        "mining-and-power"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "SMART_CONTRACT_AUDIT_GENERAL",
+      "provider": null,
+      "test_url": "https://api.gopluslabs.io/api/v1/token_security/1?contract_addresses=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "row_hash": "ac9afdf329eb89aa882ed2071bec7b185a1740524a43d5ca0151e2fa05ed5a53",
+      "submission_id": "fcf17af1-6ba7-4f97-bc75-cd09ef679249",
+      "missions": [
+        "exchange",
+        "web3-defi"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "SECURITY_REVIEW_GENERAL",
+      "provider": null,
+      "test_url": "https://api.deps.dev/v3alpha/systems/npm/packages/lodash/versions/4.17.21",
+      "row_hash": "bdf06580cec2e2bbbf087fa63ceb641c2a339116e47f13e93ee0affd06dfae73",
+      "submission_id": "33428002-b9ac-413b-a4a2-913b93712af3",
+      "missions": [
+        "model-economy",
+        "exchange"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "LOAN_INTEREST_RATE_QUOTE_GENERAL",
+      "provider": null,
+      "test_url": "https://markets.newyorkfed.org/api/rates/secured/sofr/last/3.json",
+      "row_hash": "d719b6882c631ca8cc041cb25663d612397514043caa645d785d670adcdf1135",
+      "submission_id": "17a37842-f4c4-4f5d-8b18-6ef5f8714a4c",
+      "missions": [
+        "institutional-markets",
+        "asset-management"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+      "provider": null,
+      "test_url": "https://aggregator-api.kyberswap.com/ethereum/api/v1/routes?tokenIn=0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2&tokenOut=0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48&amountIn=1000000000000000000",
+      "row_hash": "d8492e118310288d0bca2266217839b69032d437a462b01d45be9adce372660c",
+      "submission_id": "74bd9303-04dc-4ed5-a041-1d53ea004198",
+      "missions": [
+        "web3-defi",
+        "exchange"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "WASH_TRADING_DETECTION_GENERAL",
+      "provider": null,
+      "test_url": "https://api.dexscreener.com/latest/dex/tokens/0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "row_hash": "a7eaa80f10c5cae9f8520c6a3afed0a72317c8798f82b3a3dd047f45edf060a3",
+      "submission_id": "9710f051-4278-4f06-8f37-94b5d47ea5c1",
+      "missions": [
+        "exchange",
+        "web3-defi"
+      ],
+      "tier": "ts_sub_1"
+    },
+    {
+      "intent_id": "STOCK_PRICE_US_EQUITY",
+      "provider": null,
+      "test_url": "https://scanner.tradingview.com/symbol?symbol=NASDAQ:AAPL&fields=close,open,high,low,volume,market_cap_basic",
+      "row_hash": "e557c9c44c835211d1497005906adf3105ee4f43b3d6a33cb56f822f5253f85b",
+      "submission_id": "1d72f2d9-75ef-4efb-ae3c-8dfe0119d30a",
+      "missions": [
+        "asset-management",
+        "institutional-markets"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "FX_NOW_EUR",
+      "provider": null,
+      "test_url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?lastNObservations=1&format=jsondata",
+      "row_hash": "c0f98b8676b67f327eac7981490d5b7f9cfd22c0f47360cfd78eb06aec862457",
+      "submission_id": "59bb16bf-d80d-4143-9205-cc193f00f2ac",
+      "missions": [
+        "institutional-markets",
+        "stablecoin"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "CURRENCY_EXCHANGE_CONVERT",
+      "provider": null,
+      "test_url": "https://api.frankfurter.dev/v1/latest?amount=100&base=USD&symbols=EUR",
+      "row_hash": "a0939b27c5c35b7e62a083b6eda8ec90a65f76ce2d9f47838cf60ba69d79b953",
+      "submission_id": "8ed7d407-d742-4f43-a489-341b25d64948",
+      "missions": [
+        "personal-agent",
+        "business-commerce"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "CRYPTO_PRICE_USD",
+      "provider": null,
+      "test_url": "https://www.okx.com/api/v5/market/ticker?instId=ETH-USDT",
+      "row_hash": "19b8b9ad7b3fec109cb10dc3c97a53c69c7a03b60744ee44e0f6765eadf9a77f",
+      "submission_id": "219af1a6-fef4-414a-a7a6-0a5935c996a8",
+      "missions": [
+        "asset-management",
+        "web3-defi"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "WEATHER_CHECK_TEMPERATURE",
+      "provider": null,
+      "test_url": "https://api.brightsky.dev/current_weather?lat=52.52&lon=13.405",
+      "row_hash": "3f48cd617a2d87d0f6ace588317de0d121a6ef650a95f2b33de0a4979cef5a5c",
+      "submission_id": "b837cbbd-c860-49c8-81f4-71debed4c3fc",
+      "missions": [
+        "resources-and-agriculture",
+        "autonomous-systems"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "CVE_LOOKUP_CVSS",
+      "provider": null,
+      "test_url": "https://cveawg.mitre.org/api/cve/CVE-2021-44228",
+      "row_hash": "6aa11ceb5567a583f41d17b0114be4b49235fbf8934d8ba3559204d9cfbf0f24",
+      "submission_id": "bf3a4be2-5f0e-4386-b2c1-82d3220c5677",
+      "missions": [
+        "model-economy",
+        "science-engineering"
+      ],
+      "tier": "hybrid"
+    },
+    {
+      "intent_id": "SSL_VERIFICATION_CERT",
+      "provider": null,
+      "test_url": "https://networkcalc.com/api/security/certificate/github.com",
+      "row_hash": "9ee8991be8a718c745e4b5c051a1b37ca631771c8bdd672d9514feb2f5af245b",
+      "submission_id": "2e20f5f0-df10-4058-b61f-453ea15d9bc3",
+      "missions": [
+        "consumer-automation",
+        "model-economy"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "MALWARE_DETECTION_HASH",
+      "provider": null,
+      "test_url": "https://hashlookup.circl.lu/lookup/sha256/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "row_hash": "89ed40bd2c6a3e40e5643f41615be192330c5b686155275e5fd57b5661a6f230",
+      "submission_id": "5f0b199d-e6ac-458c-b53b-d536fc73fd0c",
+      "missions": [
+        "model-economy",
+        "consumer-platform"
+      ],
+      "tier": "hybrid"
+    },
+    {
+      "intent_id": "URL_SCAN_VERDICT",
+      "provider": null,
+      "test_url": "https://urlscan.io/api/v1/search/?q=domain:github.com&size=3",
+      "row_hash": "f38fd5f034838f322444fd9e2a6b8298d887b804d3c9cb41233adedfdb32fcf8",
+      "submission_id": "8a2d102d-051a-4346-99c6-086910b771a7",
+      "missions": [
+        "consumer-platform",
+        "consumer-automation"
+      ],
+      "tier": "hybrid"
+    },
+    {
+      "intent_id": "THREAT_INTELLIGENCE_INDICATOR",
+      "provider": null,
+      "test_url": "https://api.stopforumspam.org/api?json&ip=8.8.8.8",
+      "row_hash": "8170c192c626e8a006f78b49c617822af52fb1a85c5721d6361116d074ffd430",
+      "submission_id": "d99a2a6d-11c1-486e-9b4b-e71b85fd1720",
+      "missions": [
+        "conflict-intelligence",
+        "exchange"
+      ],
+      "tier": "hybrid"
+    },
+    {
+      "intent_id": "WEATHER_FORECAST_GENERAL",
+      "provider": null,
+      "test_url": "https://api.open-meteo.com/v1/forecast?latitude=40.71&longitude=-74.01&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&forecast_days=3",
+      "row_hash": "c7fc9c9936d24d15bf6c2e4d52d161cc4ba8198dc02c139c6038fd5def239f12",
+      "submission_id": "8a9592bb-6942-4070-a067-a51df54c8589",
+      "missions": [
+        "resources-and-agriculture",
+        "autonomous-systems"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "AIR_QUALITY_INDEX_GENERAL",
+      "provider": null,
+      "test_url": "https://air-quality-api.open-meteo.com/v1/air-quality?latitude=40.71&longitude=-74.01&current=us_aqi,european_aqi,pm10,pm2_5,ozone",
+      "row_hash": "d9cb633ab47098bba5b7330e5b289d274742c37d503c0673308ee482f0a523db",
+      "submission_id": "d8eea31a-0d31-45fd-b376-4b7d50e446a9",
+      "missions": [
+        "resources-and-agriculture",
+        "healthcare-life-sciences"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "DNS_RECORD_LOOKUP_GENERAL",
+      "provider": null,
+      "test_url": "https://networkcalc.com/api/dns/lookup/github.com",
+      "row_hash": "b004ec91b2c4838c6812bcd6893cc7f595add7f6b0dee3fa8c0d1e6421b4f136",
+      "submission_id": "b8b41b79-fff9-4d8d-870b-eeb6e1e72efd",
+      "missions": [
+        "consumer-automation",
+        "model-economy"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "TVL_LOOKUP_GENERAL",
+      "provider": null,
+      "test_url": "https://api.llama.fi/tvl/aave",
+      "row_hash": "84992eb9e7850ae110de0fcd4e89aad3e064a24fa71d5b6d66068ab91f192026",
+      "submission_id": "09a36032-be49-424b-90d5-9c559005f80a",
+      "missions": [
+        "web3-defi",
+        "asset-management"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "CRYPTO_YIELD_RATE_GENERAL",
+      "provider": null,
+      "test_url": "https://eth-api.lido.fi/v1/protocol/steth/apr/sma",
+      "row_hash": "a47d4f8bbf6f56a0f4f723a71c2e29af29bc502c8276edb90483a12e9a17e387",
+      "submission_id": "42336806-2c92-4342-b297-c8026d35046b",
+      "missions": [
+        "asset-management",
+        "web3-defi"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "ASSET_RESERVE_ATTESTATION_GENERAL",
+      "provider": null,
+      "test_url": "https://stablecoins.llama.fi/stablecoin/2",
+      "row_hash": "9ff0d384b737cb8b54ff3ef41a379dfd8a03b78f46d68ba7b812f123f8516cfa",
+      "submission_id": "abdc1e91-1ffb-465b-a80b-2bc3a89e8351",
+      "missions": [
+        "stablecoin",
+        "asset-management"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://api.coinpaprika.com/v1/tickers/usdc-usd-coin",
+      "row_hash": "27ca78852680d267aa8d9e0b09c5752e33820b068b3acc23e0a7d9e7ab1d73c2",
+      "submission_id": "76a462e7-f1db-49da-8d2d-d1ff7cbdf292",
+      "missions": [
+        "exchange",
+        "web3-defi"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "GAS_PRICE_GENERAL",
+      "provider": null,
+      "test_url": "https://gasstation.polygon.technology/v2",
+      "row_hash": "4a18dd7b2562bab5f9f73c565c4aedf3ec209ee9d03cf02e145a19e6cc500a01",
+      "submission_id": "aefd81dd-de8d-45b4-aa91-3999fe853216",
+      "missions": [
+        "web3-defi",
+        "exchange"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://mempool.space/api/v1/mining/hashrate/1w",
+      "row_hash": "55968a49c0ed73c71d2486085bf33af69901f0f3c5ccd8e8f34a2a2b6e391b4a",
+      "submission_id": "56d38a17-a0eb-4451-8ffb-207960964606",
+      "missions": [
+        "mining-and-power",
+        "commodities"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://api.exchange.coinbase.com/products/ETH-USD/book?level=2",
+      "row_hash": "b1f7a75b2320308eae41d9ebdd647860c4ce241670cea8a75524ffe099ae9f6f",
+      "submission_id": "848faded-9998-49f7-b642-6c3e5a6819ba",
+      "missions": [
+        "exchange",
+        "institutional-markets"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "ONCHAIN_METRIC_VERIFY_GENERAL",
+      "provider": null,
+      "test_url": "https://api.llama.fi/summary/fees/uniswap",
+      "row_hash": "55a08de8be7a28e37594a5905766947069e770075521d3bc00dec8626be7da91",
+      "submission_id": "90f2f495-84e8-4157-9ad3-4efbb9b0563b",
+      "missions": [
+        "exchange",
+        "web3-defi"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "MACRO_ECONOMIC_INDICATOR_GENERAL",
+      "provider": null,
+      "test_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v2/accounting/od/debt_to_penny?sort=-record_date&page[size]=3",
+      "row_hash": "8fb3e42135f966026f0944352fba22aa6d0615e19a396e5d6e0ff037ab429c42",
+      "submission_id": "e8d21941-13d3-4cda-ae75-638a760cb515",
+      "missions": [
+        "institutional-markets",
+        "commodities"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "REGULATORY_FILING_MONITOR_GENERAL",
+      "provider": null,
+      "test_url": "https://www.federalregister.gov/api/v1/documents.json?per_page=3",
+      "row_hash": "bf3707a8064a29f20442a4f4605a6b050c84e0b740d1d5d0dcc6334c315dc0b4",
+      "submission_id": "5c46cc30-06b5-4e0b-92b2-272f982c0ff7",
+      "missions": [
+        "legal",
+        "asset-management"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "ONCHAIN_TX_LOOKUP_GENERAL",
+      "provider": null,
+      "test_url": "https://blockstream.info/api/tx/4a5e1e4baab89f3a32518a88c31bc87f618f76673e2cc77ab2127b7afdeda33b",
+      "row_hash": "408b79c97058e4762030c14da426de7314628c5b540adddded5134d89765b134",
+      "submission_id": "06700a90-8b7c-444f-8b84-1fd37b1d7a41",
+      "missions": [
+        "web3-defi",
+        "exchange"
+      ],
+      "tier": "underserved_core"
+    },
+    {
+      "intent_id": "FX_NOW_CAD",
+      "provider": null,
+      "test_url": "https://hexarate.paikama.co/api/rates/latest/USD?target=CAD",
+      "row_hash": "9b636dc68923da94a706690b584ed627d3b50441e133d6628566b75051b3b3ea",
+      "submission_id": "475e3716-5571-4e0e-a68e-299f18e940a9",
+      "missions": [
+        "institutional-markets",
+        "commodities"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "FX_NOW_SEK",
+      "provider": null,
+      "test_url": "https://hexarate.paikama.co/api/rates/latest/USD?target=SEK",
+      "row_hash": "c6b2f3bed8d9fe60ced5a83e57e48df542d03f1ad2369914835ef265284aea96",
+      "submission_id": "0b4199c0-a94c-4e37-b98d-fd22a0c9b708",
+      "missions": [
+        "institutional-markets",
+        "business-commerce"
+      ],
+      "tier": "deterministic"
+    },
+    {
+      "intent_id": "ACADEMIC_SEARCH_GENERAL",
+      "provider": null,
+      "test_url": "https://api.crossref.org/works?query=CRISPR&rows=2",
+      "row_hash": "951f1ad765d8b02e3952818005ca73afcd81a9ebbe16ed503e5ee5d65e16010a",
+      "submission_id": "0e69c204-d777-45d9-aa30-4799e1b8f9a2",
+      "missions": [
+        "science-engineering",
+        "healthcare-life-sciences"
+      ],
+      "tier": "underserved_core"
+    }
+  ],
+  "judgment_batches": [
+    {
+      "intent_id": "ASSET_RESERVE_ATTESTATION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "9e5cad752233a25d01afdae1931bf5131730e6182f0a81a354a467ab59b0fd3f",
+      "submission_id": "3ba343e4-2ffc-47fc-9a22-7c6d0a11a7c0",
+      "missions": [
+        "stablecoin",
+        "asset-management",
+        "mining-and-power"
+      ],
+      "row_hashes": [
+        "9e5cad752233a25d01afdae1931bf5131730e6182f0a81a354a467ab59b0fd3f",
+        "34dbfab2f97bf5f5e379a12c7dd8d1daee6c8249cc9cd9b7f5bb5ef334abbe3a",
+        "af40b059182d94d2a16deb43f1916ff2ba5dc5eb675507fc7371aeeff4aeab5b",
+        "e48e19b0f806578e5ab4b5edf182769cd3bb6043059d0a6ef02165a869a8568c",
+        "b5f4bf22f646d4624a132fdb2cd8858325de39b50ec483a67b23e39066b7dfe2",
+        "98ce9381359ec0c70e1ea20b449d599ff18ecf0d98e29cb402ed1f4782360dc1",
+        "aa513c73e18a49a1bf659d693c1e58142ea667ceb7f1824b40bbb5c1a5aeae39",
+        "ecc6a9f816cdcaba27e4c895af61722769d07cafa046d88c0ae1a2889ce8a690",
+        "bfc9d1f2cb95a3edbac01a0755fac689880cd20de6e3878baba25b066438afe5",
+        "1bc75bd08b90be26acedefae702a12ed69293ffd8fe447acd596ff221616e129"
+      ]
+    },
+    {
+      "intent_id": "SMART_CONTRACT_AUDIT_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "0d6670dc599b9674cc11b4b137da5950cc20dc76c4be85e229f8a3a5a491cada",
+      "submission_id": "97866507-89c3-42a3-a3fb-2452b6f0d33c",
+      "missions": [
+        "exchange",
+        "web3-defi"
+      ],
+      "row_hashes": [
+        "0d6670dc599b9674cc11b4b137da5950cc20dc76c4be85e229f8a3a5a491cada",
+        "9dd8ddb2379371702073992bfc252998b779e61364a48a543f6117778038c5b2",
+        "37c13accc7372dd5bab68a524210c659001a8dfc4eb2ef5de91ca2e45cece306",
+        "4a0e21a7818902faa7bc571e1e0e8777e9e815571653e9e11fc6f0d9dedf8b94",
+        "0b4034853c9e6a24075cd3da2d9785f37e43eccc81c3d024c27751324424bea1",
+        "060a57a825755361da153466bea971a6a48e649dd7f8ff5a715299bd276da4c9",
+        "3fa72c5830f36d30f9fcbd8e676de7f1133874b10015ecaa725a6bf069ed3ea3",
+        "7bb9d320d5d25524306e8d8ea06ec83787e85c3a6e2901ed12cd7004196717a7",
+        "cbcd8f7bc0fc1d4553b5b4c795b488dd704c3ac24e0b101471d185765bd38555",
+        "5b01b0e325266713f7ea14c3413f4cf3e42ba2dc8a7446f3b3e062935f03b097"
+      ]
+    },
+    {
+      "intent_id": "SECURITY_REVIEW_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "39013c9dbcef4db876913e9a9f06fec6df69de82643b73e5ad46a1f371d2c6d8",
+      "submission_id": "00bd2bdc-8dbe-4fd7-a70b-34a951e4e9c3",
+      "missions": [
+        "exchange",
+        "model-economy",
+        "web3-defi"
+      ],
+      "row_hashes": [
+        "39013c9dbcef4db876913e9a9f06fec6df69de82643b73e5ad46a1f371d2c6d8",
+        "7bdab43b99d9169948fd5e7daf913d70de1a789dfad69cc541b2d1d72e749754",
+        "11fcecd82cbc9d09263965cb55d05eb41fbd46da9230a956bb962748126400e7",
+        "6fdcf5370c7003144290f7c4c9612a4f9ef9121a33bcda566c86d6db0805fc69",
+        "7b36c73ae137a7bcca4dd422becac20c3daacd74e7101c2bdf19ced933a0c17c",
+        "110fee89eeeea281e00537405050f9339379cfda5e5ee6eb4e83aafd9f1d655d",
+        "6bfcf8bfefc8871296f85d7a5824e4d815c89635b0301d3998be7ca5d90371cf",
+        "1ed45a72d6564ce4f6c96e698755e2590acef92dff07aac262912c0f1f718193",
+        "ebd7664c893ea89179922b0a2ac7d04258d92187474bc083b022112d5c759108",
+        "ff896921125c9ae8be71864ac1955ec23de924eb625769823690f69724dba41f",
+        "a4cb40b746f46d87621fe6e4bf6511c85af3318eb352b16f91d2c5ba804f7047"
+      ]
+    },
+    {
+      "intent_id": "CODE_PATCH_VERIFY_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "dd55519505d0250d4e9dd9589d77935016ea4f775cc8e97eb372470898badd5e",
+      "submission_id": "4ada0066-9ff0-4ad3-82be-bfbd3390ab50",
+      "missions": [
+        "model-economy",
+        "science-engineering",
+        "autonomous-systems"
+      ],
+      "row_hashes": [
+        "dd55519505d0250d4e9dd9589d77935016ea4f775cc8e97eb372470898badd5e",
+        "39b6449aefc0eebec7206490af986c06cef451a2117ff2629a23e4157de42944",
+        "6942121543aa82a2455a4a85f38246a89d915b1ee8dcf2aad1203211cdb6a864",
+        "a211b2b1f1e9320254ebdd9b1d84290f1e8afcb17c55415e584ade1c381a3bc2",
+        "8dd0f5f93ef57ba5d1a6e0593e262280cbec079fe8608d128848c9034552d331",
+        "de919f2ad2d252ae8b20eb65685f0b95ed0b41a07afd1dac97ae4d02e05bffae",
+        "b98cdb5a0aebbb4d379153ce403c10959d7f2df188fc1334a0dd1f28d4147ba5",
+        "58c0194984b72945c9d0521c630621ee5cfcd205a2c33b78526b42b62071198d",
+        "699537f05dd451562208664890b5dcc8e4025861e3ecd5eab920ceded0f13713",
+        "09dc47e2a5379c143b588995de947eae89e493d9b86dcf09570c2934eb79b0bc"
+      ]
+    },
+    {
+      "intent_id": "CODE_REVIEW_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "21c814ebdb82113be5263d9c4ec8d65423985391ed64010bf49a3c7879d74aed",
+      "submission_id": "887e0ded-14f7-45ca-90e1-7d38e8fd053a",
+      "missions": [
+        "model-economy",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "21c814ebdb82113be5263d9c4ec8d65423985391ed64010bf49a3c7879d74aed",
+        "f39659e4ce01a6232f089fd063caf9dbda43b68f079626ce3baeccb396b43863",
+        "09ec17452e36c43a1315e2c19a040bde056ce64e354c1c2493c2823f8121e002",
+        "cb4381bb218db2e3cb9ae666ebd2ef57a354d7c8661b3fd57751f3ad25059fe0",
+        "639ba846fe46ef7af82cd218c1b7366a804957251ad9a38fabce1926e07349fe",
+        "3b38d690afa9bf30095a2e90461e97ebbb4914b0b1411ab15441d9cde12ec141",
+        "b477424f30725f65ad1147deff0300af5403319e6e457949ba87b3155eb8fdc2",
+        "4987b3874373846f8b19fe46c6ca772f494c8d295ec9b0020e767dbebdf8a1da",
+        "5726dc8e11105d1cbdfd2de29c57ab62ef69526bbe8fbdbdd339493d6208fe07",
+        "2ebeef1b6b1031fd79635eed37a60d0583438d5812c9803356acb3960c28896c",
+        "bae1cd39fea18cebc109472ef37c907827deabea3a3fd41b7f371357d78ea09f"
+      ]
+    },
+    {
+      "intent_id": "CODE_GENERATION_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "eb9e973e83bee518ffe93c1b4995e2cacd49824aed6a350213abf2e5586258c6",
+      "submission_id": "0ce6a056-83b6-4f58-b851-68348f5aad8f",
+      "missions": [
+        "personal-agent",
+        "model-economy",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "eb9e973e83bee518ffe93c1b4995e2cacd49824aed6a350213abf2e5586258c6",
+        "57e13aff6d31bf559b850f3c8c77f891eca86fd0fc639c737f73bd547c328c4c",
+        "d66f0880f059e8cb87b45f125978a6aafbbebc38b8a61e6d286477bc9f3310ba",
+        "bcdf4f325d22622006e45bba4cb272e4c13049aca9c373638bca7f22588e818a",
+        "bce7fecd662c6d50201e3b1188e3346a86d3df3b6997ea4d94917affde21cf37",
+        "d4d0d4e2e4067b8a613071aff59e41a9072bd7a430f9041693a6a1fff23e12eb",
+        "e464f4b401074969e412d338a874b470dce2a794a1b1076a62054e98e2e6558a",
+        "d64a7a7c7f3c6519237ca4da42987cac0ed8985dfc2cffd41839385bac6e8c7c",
+        "2113f16c28161ae3c7eec27ad015cd2c037bad63c1df7f0742b7e6ce268d5357",
+        "3bd566f8606a7cf47d47a00240a6f1281337088ae01c953b36b2c8abf140d6fc",
+        "03554733c44b2542ff01c0ce68c8e51ace5a2c309753ded0dd28e5ea11ffba72"
+      ]
+    },
+    {
+      "intent_id": "TASK_EXECUTION_QUALITY_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "8ad016f7af49220904b7d19a369983bb8b8aabee29121857833ae0fa8ee82bb0",
+      "submission_id": "754f0a5f-6c62-452f-b6e4-72a4eb146bdf",
+      "missions": [
+        "personal-agent",
+        "autonomous-systems",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "8ad016f7af49220904b7d19a369983bb8b8aabee29121857833ae0fa8ee82bb0",
+        "c3f2cbd95518bfc302c4235baf5403cda35e73428b625f5accacf288273e24f3",
+        "5981fef9e6d022b384a240eef5a90db25412832d22a7736c8596520d31952140",
+        "1b174b97be785e9bef1d6da692d2758af40558c1f46e20ff21e48c093d4eaca7",
+        "ae98141377ecbc671051f44d84c2ff97ca562bba4dfd861e0602eb927882d22c",
+        "319e001e399a32b4ffeeffa49f16e95ff8e0c6a7bf1bab959e90672bdb452e0d",
+        "55d76fc0e25e0641438873e77a39f6cb6cc3750b7e82744ca32777df19c753ec",
+        "c3e12621b6e390375a3b2fa6a4ae005a3996ffe1ebbb0c8f705631e5543e9bfa",
+        "cefbe9212a0eb8f39a4881ca86ce908794e67839dc1d40065e4624b6afb63196",
+        "b24fb72db1a7bee18c5b00a12f925d6150e09a312459fd75ea266b9e21a35a19",
+        "de59bab6115906205545637447aee2b2ac59b8f44184ff148d19bff70d4ce9fb"
+      ]
+    },
+    {
+      "intent_id": "CLOUD_RESOURCE_USAGE_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "d7bd5207ea3e3aaa45d6c357cea640532520122233ddc9ed23ccb209d63f473c",
+      "submission_id": "83b283fb-52bf-4ad8-b2c0-15e7988848e8",
+      "missions": [
+        "autonomous-systems",
+        "mining-and-power"
+      ],
+      "row_hashes": [
+        "d7bd5207ea3e3aaa45d6c357cea640532520122233ddc9ed23ccb209d63f473c",
+        "cf3c5d470fac0235684e19b0a938e599080a74c1a4abf8dc41f3cf44d1035f80",
+        "16a82f033da1d50c8df0b439dc0f9a4d42820da88e7923745385ee9951272f78",
+        "15423ff827e4ab2af691cafaa522618c624c1c2f3c63b631f42e16b8cd791a57",
+        "35f6276bda1a2ce962f0162e9c4c449bd01efa17cb20c53f46ebc3825ba04d69",
+        "e876cbafc8ce4be1526c8da48f887c5b515a2e2cc7b2ff8a9b17c412c697d235",
+        "0d886f824e5c26c36bfe53dd184f9e45790d215e5cb8af7599ed4f30cb325901",
+        "210a7a4ffecb9ccec60083ed7179309e21a124f31e007feb7e8510d4995f5321",
+        "a175df23494b7a22dc8a670d905175848f065a108d0204e025245869c186cd33",
+        "678ba9c504c7aa247b18502fb280359be44971786b803a59702bcbc10c40ee47"
+      ]
+    },
+    {
+      "intent_id": "SLA_COMPLIANCE_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "643ce3f267e18cdb84a4baaf705fe5627b26a183b568fdf865b7ef7bd33ad608",
+      "submission_id": "2ed0799e-1a91-417d-b1e3-dfca60f43bfd",
+      "missions": [
+        "mining-and-power",
+        "consumer-automation",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "643ce3f267e18cdb84a4baaf705fe5627b26a183b568fdf865b7ef7bd33ad608",
+        "096bef2362a72cd9673447429dd90f318cf0fc56cb3e04ef4193c733746d5894",
+        "a74948c65e846205e5d053009baed9e1676b393843d254c1a847d32a9427d51c",
+        "a4a4f6463facbfb89011bd4e76e076b38053c2678d23cb6702c4eddeb1b1ca34",
+        "345645f6c25f7c5ac9b2a3262edb307a38f14eaba6cf9d246dd48421570596d4",
+        "e797b93fa46a3621cba4881aa3bc7f13071f0bed4aa826d4376f3e1efe1af4d9",
+        "26145770589659b47c3ad83d434ba94e92de7bd14d669cedff084cd1e14bf1b0",
+        "f0b0c91302ee07ae621faec05da5b904a67e4eb558f8a9b47f535d94452d81a7",
+        "bcd59fbfafb0cb8491c1c2c0ec955b6516fd5b2ab6efc250e028662e6efead8e",
+        "3ea509fa2a0d370228823ba306aa2a597e7e64a1ca8cf19b51b09769bdc826c8"
+      ]
+    },
+    {
+      "intent_id": "CREDIT_SCORE_VERIFY_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "4d88cad9a1b35ecec9c1086c7210c61a5680528ba46675e9108c5606bd1269ef",
+      "submission_id": "3ef2e681-4634-4209-8281-e071f295f909",
+      "missions": [
+        "institutional-markets",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "4d88cad9a1b35ecec9c1086c7210c61a5680528ba46675e9108c5606bd1269ef",
+        "34b9b1249983fe95fe4dd81d143250ff935800e62b22fffd19568dba31f8555f",
+        "dcd736f7fb8ee2b19e9eb8e5ccc16351be3c6e6adde3fd41f738e9ea9a6ed9ea",
+        "6eac0c32e86b9f5080f723f2c48e5aa995749fc7d2f1173e91e84e95f56064da",
+        "4c3205fc196ef94f19b61a428a2453c963779b4d9eaf09a1cf6c1267071c658d",
+        "517f75e58a6b0de343535399b3dfe37ec4257070a01af031170f1aaf0fc3c739",
+        "2d9943959455448fd4d7cdfc39856eccaec3d38ac8dda1bd463be0ae1420cb57",
+        "66fc56edf117ff45481a5e06a0e904d5d972f8cd025ab1b0e020d650a25037e0",
+        "4ccf1ec5e34f8be5268a3d4424b48d5e12ffeb58dd452cac87dbdcccbe980033",
+        "a710fc45bea26da4a9f4c6417e26a54a8c5e17b51ef01b68932ababb97fa9bc2",
+        "8cafe37d9abf9b42cbc5db75bf92067932bebf9a1a60dc143762cf00e9f35a21"
+      ]
+    },
+    {
+      "intent_id": "INVOICE_LEDGER_RECONCILE_GENERAL",
+      "admitted_count": 9,
+      "anchor_row_hash": "53de7947c5db236a074f72214d9ecf6c95f23cc6179cbd431efc617c28db5e31",
+      "submission_id": "baf04146-c8ef-4171-b14c-082871829037",
+      "missions": [
+        "business-commerce",
+        "institutional-markets"
+      ],
+      "row_hashes": [
+        "53de7947c5db236a074f72214d9ecf6c95f23cc6179cbd431efc617c28db5e31",
+        "b6c99bc29eeccb8f53faa8e8e574bf5952211b262018197bec3d3bc02739fd52",
+        "7f3fc7c00fa9b18ebf5d9626204abbbd3b1380a4803b287e51bf1f4d7f3da303",
+        "c5e14dcf9b5a3e2376feb9a134c383567985a7bca8c20451b8e42eac5d995e42",
+        "aa0a0caa2e6a38dcdd6657dc71a4382c93467dad1995185d44184528021ff225",
+        "c80780e911eaed53a7cdf317fadd0f1455890e8bef1029a21ebcf94fad2bca0c",
+        "71fe9ef02ebaaba1509d2af0cf528e9191cae2cf6a2bf881dad73d84efeaeaad",
+        "3b5a20ccad79409aa721df255439c44dfc0fc085e31da32851194850835f7c3c",
+        "f122eab676afe467d46cfc31e1be931ec3ce5a6578a4f919b61cb25fb9e076c4"
+      ]
+    },
+    {
+      "intent_id": "CONTRACT_OBLIGATION_AUDIT_GENERAL",
+      "admitted_count": 9,
+      "anchor_row_hash": "09fd1d4080439c10b122e8a5b2a08a50d07e581fa83d7169d25213c31cf858b7",
+      "submission_id": "1d650caa-ae39-47e1-926e-d880b21c9133",
+      "missions": [
+        "legal",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "09fd1d4080439c10b122e8a5b2a08a50d07e581fa83d7169d25213c31cf858b7",
+        "d11e09ea5071331d904c222c42293c9da5c8fde776b3913d0cff6867abbafa0e",
+        "fda46dbe3cfe4f3824825d521d24f59505291dde071fda7485c671035d3f1fd5",
+        "4cae4d7d5e80586229ab8fac0443c1c9899500af87d541e062b89dd9c7f26c2d",
+        "544d8b81f2b2537c26997e2a045cbf24027509b0a99de1a46e382cccd7494848",
+        "150459ee9d7ef135737093f409bd66f8bcadff34b571e8856c35af30c1a72549",
+        "e4d46a474b9ab9b71155b63116ae9012dc59c60f3f0e0fbed1dcfd1cedd136c8",
+        "53cfc522607a8506ac6d59887aab3502d69a366ee9704ecdc312562650c4f774",
+        "6c24e757c3ea8e48181f2f19ee4c4b1a66d7358375b8667e88b50fdfdc2e0d7a"
+      ]
+    }
+  ],
+  "mcp_evidence": {
+    "package": "@telegraphprotocol/telegraph-protocol-mcp",
+    "version": "2.4.5",
+    "transport": "stdio",
+    "node": "https://devnode.telegraphprotocol.com",
+    "network": "eip155:11155111",
+    "wallet": "0xeDD64Ad1AB5310f17036b033e938D1133f35CbC0",
+    "tools_verified": [
+      "telegraph_intent",
+      "telegraph_ranking",
+      "telegraph_account"
+    ],
+    "sample_ranking_excerpt": "{\n  \"epoch\": 311,\n  \"next_ranking_in\": \"2h39m12s\",\n  \"intents\": {\n    \"STOCK_PRICE_ASX_EQUITY\": [\n      {\n        \"rank\": 1,\n        \"miner\": \"argus-asx-share-price\",\n        \"score\": 1,\n        \"status\": \"active\"\n      },\n      {\n        \"rank\": 2,\n        \"miner\": \"asuraproof-asx-equity\",\n        \"score\": 1,\n        \"status\": \"active\"\n      },\n      {\n        \"rank\": 3,\n        \"miner\": \"asx-share-price\",\n        \"score\": 1,\n        \"status\": \"active\"\n      },\n      {\n        \"rank\": 4,\n      "
+  }
+}
