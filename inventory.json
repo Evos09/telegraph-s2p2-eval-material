@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T18:03:05Z",
+  "generated_at_utc": "2026-12-30T18:05:02Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 35,
-    "judgment_admitted_rows_registered_intents": 348,
-    "judgment_admitted_rows_total": 357,
-    "total_admitted_evalpool_rows": 406,
-    "total_hackathon_eval_submissions": 84
+    "judgment_registered_intents": 40,
+    "judgment_admitted_rows_registered_intents": 394,
+    "judgment_admitted_rows_total": 403,
+    "total_admitted_evalpool_rows": 452,
+    "total_hackathon_eval_submissions": 89
   },
   "truth_sources": [
     {
@@ -1392,6 +1392,116 @@
         "e1d954c4df4f4f50000878b464485e127f3615874e1b4a9b5dffbcf43d8906d0",
         "c1909e5ef446f8666df17d1a252558968cfcccbc86c80e40fcb74ef22f2a4748",
         "f4bd1cff18d1e07512384781d683c2b593130550ed831c3506cad91bc1e6101f"
+      ]
+    },
+    {
+      "intent_id": "GRAMMAR_SPELL_CHECK_GENERAL",
+      "admitted_count": 7,
+      "anchor_row_hash": "a28a1335330dea6e8f97ccf90ee1fcd717922d82a652b8647f2c476f490622fa",
+      "submission_id": "c4a4f6ed-27ab-4b11-adff-a9494519d29a",
+      "missions": [
+        "personal-agent",
+        "consumer-platform",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "a28a1335330dea6e8f97ccf90ee1fcd717922d82a652b8647f2c476f490622fa",
+        "a19b95c22155c21599fdb9a86e6113ae58e991deeeca8f4eebd57ec403474c16",
+        "9e772b4224a6a03138b2341190280a25ea2a65edc1f1be914dbd4f1b0ced8ace",
+        "0fdf48399fc4fa1dfe5237488dc1f42e83ca83fa96fc0ea487983c5a3dad46b6",
+        "3a00e9fba8ae2dafd351bb73f78c923872fa284211f0771eaa29ad67f3dc2d48",
+        "959ccc75e5bbed03b8f5abc7701d92cbd0622920d8c28c1ab353fa1052e6ec4c",
+        "2c3e200b483cabde4526d6ec0a935b07a60b0d191836b538071c19868cc32dd9"
+      ]
+    },
+    {
+      "intent_id": "ENTITY_EXTRACTION_GENERAL",
+      "admitted_count": 6,
+      "anchor_row_hash": "cb43f67f7c7480d38d12fc94117d9434329308ab5e5ee4d87c73fd247abc843f",
+      "submission_id": "bf010d5d-c6b2-461a-a149-b3cf097a4f05",
+      "missions": [
+        "healthcare-life-sciences",
+        "conflict-intelligence",
+        "asset-management"
+      ],
+      "row_hashes": [
+        "cb43f67f7c7480d38d12fc94117d9434329308ab5e5ee4d87c73fd247abc843f",
+        "ab3b3874d56c44ab2eb33a0094a6f1092183e525ef068de779d28f730a5c11bc",
+        "6d5570b60237cf61eb285bed3f26fdd06c7175bd77e4aa9dea56b9592ea2eee7",
+        "e18e832a12dcb780ddce0bf4f20ccbbe83ae0917b7a2667f68be9479bae62147",
+        "b8477d1ae460784a695061277a5762cda2c76f4a47cdd1ae93942c9072ceb91e",
+        "6e4f1763c849ac0609291d33132a8b8d3f8e0a2ae9b81e90ece1a17ad80166e6"
+      ]
+    },
+    {
+      "intent_id": "CHATBOT_CONVERSATION_GENERAL",
+      "admitted_count": 9,
+      "anchor_row_hash": "2e7ce249fcf04c286acf23f0f4f8f030273a78b25792067a6c625ad2fabb4225",
+      "submission_id": "45b3bcd5-d70c-4cdb-a702-22e987ea6769",
+      "missions": [
+        "personal-agent",
+        "consumer-platform",
+        "model-economy"
+      ],
+      "row_hashes": [
+        "2e7ce249fcf04c286acf23f0f4f8f030273a78b25792067a6c625ad2fabb4225",
+        "6da02d1bf516e573ef4391c3b3ccb30d9441038d3ac6e416ed813fb0c15ba39c",
+        "b76cb7b901440d685a6b4005ec9ee261e93aa17e718b99347c7313ca8f5b7c7a",
+        "f06819d032b1ce3a69f6bb08f70c5332f8aafb1759bfa84d932e3e0821cfc240",
+        "8e6d5d0c463cc88e0e3066f8debc0c6b423b0b110bcbb2fff67af7989e06eb39",
+        "a14e405cc6ee4e4e89a513e611ca9d250d82c9e948daa35d1c82f5f36aeab42d",
+        "1a26e3a8e97fd212d378f7d51e205253398db805e0a4498a5e12bff97c2f5f3e",
+        "c8cd5a20bafb4e6fa8d899ed34e614eb459ece2be12c5c9c1881b91e664e4954",
+        "1f494b700d9a0856e457039d7bd03199ac24ab54b4d2aec99ba1005c47529246"
+      ]
+    },
+    {
+      "intent_id": "SEMANTIC_SIMILARITY_GENERAL",
+      "admitted_count": 12,
+      "anchor_row_hash": "b239c5febe2af24f74084bc04b6c0d88e98f5f12a3152956b2cb9739c4d32b9d",
+      "submission_id": "212fd53c-d17f-49cd-92f8-4dc531e5e79a",
+      "missions": [
+        "model-economy",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "b239c5febe2af24f74084bc04b6c0d88e98f5f12a3152956b2cb9739c4d32b9d",
+        "a49219664c8c08a6543cd7f5bdadc8d1c58770507caf70e7c32a087fd288b44f",
+        "059a5e3ec9eb37f3d2942fc75889f7933fe7e53474a945441d6da9af768fc235",
+        "4b3ebddd1cb1badcd9c25f28a65f57697b482afde628a64b44ba3b15eeea622a",
+        "fbf513f5df98f410b491f7744cb93f9bfb2f7f02fd38a039b9ba1b1bab6dc7a1",
+        "97339cc73434c4e6727d42a0f3fe7296c9704df8d321112256c060aece6cd2bf",
+        "c190bb8540f547d04ef2f013db7eea679e587f12047e5b0b1d64568c527deae4",
+        "59f20e8773f976f0c8ca43b3afa2ea88ba29397707f7276765cbaf5e1d9d9917",
+        "0e2dc4207eb8d6a65a9771f9f6221419fb87cc5d88c702792ca07888661531ba",
+        "76ec388fb07b83a7d9805d799e6c27f7cafb3b18e525f12aebefcb31a9f75427",
+        "1da4cd990698016abe53be801415ef0831880750ed1d5673379c6096ed41e1a9",
+        "3ba7770cc2b511dc466d26d37a8265f1c2c2be5d1b587a1ab256c64e0d90564e"
+      ]
+    },
+    {
+      "intent_id": "QUESTION_ANSWERING_GENERAL",
+      "admitted_count": 12,
+      "anchor_row_hash": "d8bc0b4967a0d39344ad7ed13a19ab3f10d2cf94cbe8dd0869d5fdb281c4c828",
+      "submission_id": "b7ed0cb5-abd1-447b-8ac2-1f48796d7e78",
+      "missions": [
+        "healthcare-life-sciences",
+        "science-engineering",
+        "personal-agent"
+      ],
+      "row_hashes": [
+        "d8bc0b4967a0d39344ad7ed13a19ab3f10d2cf94cbe8dd0869d5fdb281c4c828",
+        "68f26e3b8cb8df918a83964babce8261c88a66fc4d7e9db629f36f9584d83340",
+        "39073e6c9085af7e70325a766af70f3f9a11eb67ec4ce6f160652b42a360c4a5",
+        "a0990a7a356631ee93b897a0f0cc99b802b743089f5f43219b3c7b1963ab43a5",
+        "1c4412d5287fca829c65a4048bff9769e442f01693cd1e1b4454bc6f9322608d",
+        "087484b9341812ee43751e70b30d7ce78b389a0548c4992bbb262ec39690b56f",
+        "265791872b0239d5accf72fe7d805917a2f850f4bc30ca03f66b7069f70835b1",
+        "620dd1605ca5d38675f952728ea13f105d1a0166268f5f88ebe17ecb86562d68",
+        "4dd1dc64d9aa5745b0fb68176a76c21c82f6efd64ab3a7cb08a4b38b8274ffc7",
+        "07059b8b6c2d2826e76a56dacb9511e4d0f6135ae5c699b152cb04d518593b87",
+        "40c4f3bdef6b3ee144d716878b1a31c96abd270e2f57ddc3a9b7081140d391c4",
+        "395164a6b9d16bf5df1c99142e77d7515b334e7578603b2c00f479032d8581b1"
       ]
     }
   ],

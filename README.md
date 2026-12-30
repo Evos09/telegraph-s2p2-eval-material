@@ -12,10 +12,10 @@
 |---|---:|
 | Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 6` verified rows each) | **35** |
-| Verified `preference_pair` rows (registered batches / total incl. pilots) | **348 / 357** |
-| **Total live-verified Evaluation Pool rows** | **406** |
-| **Official signed Hackathon `EVAL` submissions** | **84** |
+| Registered judgment `preference_pair` intents (`>= 6` verified rows each) | **40** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **394 / 403** |
+| **Total live-verified Evaluation Pool rows** | **452** |
+| **Official signed Hackathon `EVAL` submissions** | **89** |
 | **Telegraph Season II Part 2 Missions covered** | **18 / 18 (100%)** |
 
 ## Reproduce & Verify Live (1 Command)
@@ -87,7 +87,7 @@ python verify_live.py --check-apis
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Verified Judgment Preference-Pair Batches (35 Intents, 348 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (40 Intents, 394 Registered Rows)
 
 | Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
@@ -126,3 +126,8 @@ python verify_live.py --check-apis
 | `RESEARCH_SYNTHESIS_GENERAL` | 11 | `c1f5f3039c4c...` | `09e11e34-1335-4493-b27a-9b1b56112bcd` | healthcare-life-sciences, science-engineering |
 | `PLAGIARISM_DETECTION_GENERAL` | 12 | `127791395aa0...` | `6e8f7c33-a95a-483e-8cf4-fa907ed702e7` | legal, consumer-platform, science-engineering |
 | `TEXT_SUMMARIZATION_GENERAL` | 12 | `df6d7c08d55f...` | `e1f70213-f39b-4ea0-a20f-9499ff5ee8b6` | healthcare-life-sciences, science-engineering, legal |
+| `GRAMMAR_SPELL_CHECK_GENERAL` | 7 | `a28a1335330d...` | `c4a4f6ed-27ab-4b11-adff-a9494519d29a` | personal-agent, consumer-platform, business-commerce |
+| `ENTITY_EXTRACTION_GENERAL` | 6 | `cb43f67f7c74...` | `bf010d5d-c6b2-461a-a149-b3cf097a4f05` | healthcare-life-sciences, conflict-intelligence, asset-management |
+| `CHATBOT_CONVERSATION_GENERAL` | 9 | `2e7ce249fcf0...` | `45b3bcd5-d70c-4cdb-a702-22e987ea6769` | personal-agent, consumer-platform, model-economy |
+| `SEMANTIC_SIMILARITY_GENERAL` | 12 | `b239c5febe2a...` | `212fd53c-d17f-49cd-92f8-4dc531e5e79a` | model-economy, science-engineering |
+| `QUESTION_ANSWERING_GENERAL` | 12 | `d8bc0b4967a0...` | `b7ed0cb5-abd1-447b-8ac2-1f48796d7e78` | healthcare-life-sciences, science-engineering, personal-agent |
