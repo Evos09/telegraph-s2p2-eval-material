@@ -12,10 +12,10 @@
 |---|---:|
 | Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 9` verified rows each) | **22** |
-| Verified `preference_pair` rows (registered batches / total incl. pilots) | **224 / 233** |
-| **Total live-verified Evaluation Pool rows** | **282** |
-| **Official signed Hackathon `EVAL` submissions** | **71** |
+| Registered judgment `preference_pair` intents (`>= 8` verified rows each) | **23** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **231 / 240** |
+| **Total live-verified Evaluation Pool rows** | **289** |
+| **Official signed Hackathon `EVAL` submissions** | **72** |
 
 ## Reproduce & Verify Live (1 Command)
 
@@ -86,7 +86,7 @@ python verify_live.py --check-apis
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Verified Judgment Preference-Pair Batches (22 Intents, 224 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (23 Intents, 231 Registered Rows)
 
 | Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
@@ -112,3 +112,4 @@ python verify_live.py --check-apis
 | `SENTIMENT_ANALYSIS_GENERAL` | 11 | `a9dac5dd5a8d...` | `f2c2617c-041a-4293-9606-506037450fc0` | exchange, institutional-markets, consumer-platform |
 | `CUSTOMER_TICKET_RESOLUTION_GENERAL` | 11 | `a5e90681097f...` | `905415ef-9c83-4228-b379-0d0b74c7fcb0` | consumer-platform, consumer-automation, business-commerce |
 | `FARE_RULE_VERIFY_GENERAL` | 11 | `eba1ac893d77...` | `fa1b6818-79f8-4ae0-84d0-d7c275789b5c` | consumer-platform, consumer-automation |
+| `FRAUD_DETECTION_GENERAL` | 7 | `a81c9bd708e5...` | `eda99ba8-30ba-46e0-9902-dabf63bcb7fd` | stablecoin, exchange, business-commerce |

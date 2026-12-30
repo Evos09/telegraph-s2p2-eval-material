@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:05:29Z",
+  "generated_at_utc": "2026-12-30T17:11:39Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 22,
-    "judgment_admitted_rows_registered_intents": 224,
-    "judgment_admitted_rows_total": 233,
-    "total_admitted_evalpool_rows": 282,
-    "total_hackathon_eval_submissions": 71
+    "judgment_registered_intents": 23,
+    "judgment_admitted_rows_registered_intents": 231,
+    "judgment_admitted_rows_total": 240,
+    "total_admitted_evalpool_rows": 289,
+    "total_hackathon_eval_submissions": 72
   },
   "truth_sources": [
     {
@@ -1102,6 +1102,26 @@
         "8e7c95debf598a7088dda3d5f3caa56b635f5db16a993f3a8303d19bbb6b42bf",
         "9dff5745ade46e87c73bbf7b0d3908f4715513b01d43edf78930591b4b7be17e",
         "21d43389710768fff54ecea4aca9c0ddfbff7dce0f6749f663f46b4bbcab9d78"
+      ]
+    },
+    {
+      "intent_id": "FRAUD_DETECTION_GENERAL",
+      "admitted_count": 7,
+      "anchor_row_hash": "a81c9bd708e59205145493780ef221000f4c8b0026367e8ead25473730e5e297",
+      "submission_id": "eda99ba8-30ba-46e0-9902-dabf63bcb7fd",
+      "missions": [
+        "stablecoin",
+        "exchange",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "a81c9bd708e59205145493780ef221000f4c8b0026367e8ead25473730e5e297",
+        "919dfa84c2f70f179ab110d3fb5fe567231422cd77249b344659803d67e1145f",
+        "a37802e64e7a32944d5f88194fdf5223b806004cd02c294958c981b0228a8677",
+        "8b694eead0bc6f31ec39d31b5798d31477d08a43a2773698c8b8d633dfa13d80",
+        "85e08c72f25c4847bca9b834cb855f086818a4d3d3dc0c5f34d698e9db6a9d62",
+        "6bae884715aae618cef013a19e94b537f703ce89aa2f0b01bb18982e1ba9222e",
+        "edb51200629ea36dd7d018f49ff114f86dfaebee3df2756c4941f114b98a777c"
       ]
     }
   ],
