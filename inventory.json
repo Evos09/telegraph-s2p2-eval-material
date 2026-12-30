@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:28:10Z",
+  "generated_at_utc": "2026-12-30T17:28:45Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 28,
-    "judgment_admitted_rows_registered_intents": 282,
-    "judgment_admitted_rows_total": 291,
-    "total_admitted_evalpool_rows": 340,
-    "total_hackathon_eval_submissions": 77
+    "judgment_registered_intents": 29,
+    "judgment_admitted_rows_registered_intents": 288,
+    "judgment_admitted_rows_total": 297,
+    "total_admitted_evalpool_rows": 346,
+    "total_hackathon_eval_submissions": 78
   },
   "truth_sources": [
     {
@@ -1236,6 +1236,25 @@
         "8b6773879f697cc4191a5725c3b287448bb7d0481cfab3415ed6fcbe6eaf38e1",
         "31906a0184c8ffb2b909a52c4bcffcc945eab86d2450fad53760a693ca9e8b20",
         "dea68e19df3f82b4e57f841279d6635bc198664ba635277b5096eec41d57dd0c"
+      ]
+    },
+    {
+      "intent_id": "TRANSACTION_RISK_GENERAL",
+      "admitted_count": 6,
+      "anchor_row_hash": "0bad76bdf40f9aa8e30400a4b822e2556db56028a04c63605376482583f4253d",
+      "submission_id": "42f99963-350d-4580-98f5-8126f8930e45",
+      "missions": [
+        "stablecoin",
+        "mining-and-power",
+        "exchange"
+      ],
+      "row_hashes": [
+        "0bad76bdf40f9aa8e30400a4b822e2556db56028a04c63605376482583f4253d",
+        "4f950397423af05243480cdb807e6b989d1f4e23e7cfdee3ef9d56886e00b3fe",
+        "549a161283fe71443adfe344b9c362aa8a613fce39a3470dde24903dc397e47d",
+        "d3d27a8f1cc4f48f1390978dd0ce342cb72b9580e7919068163a4d3703c390a5",
+        "8d33c47664b63b99344b5c928ccea0a760900c7de7989249999909d980e16edf",
+        "7fb413b3e7e1d2067a1137758faf07a649dda0397e67b02046a42fe4b8b9fc1f"
       ]
     }
   ],

@@ -12,10 +12,10 @@
 |---|---:|
 | Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 7` verified rows each) | **28** |
-| Verified `preference_pair` rows (registered batches / total incl. pilots) | **282 / 291** |
-| **Total live-verified Evaluation Pool rows** | **340** |
-| **Official signed Hackathon `EVAL` submissions** | **77** |
+| Registered judgment `preference_pair` intents (`>= 6` verified rows each) | **29** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **288 / 297** |
+| **Total live-verified Evaluation Pool rows** | **346** |
+| **Official signed Hackathon `EVAL` submissions** | **78** |
 
 ## Reproduce & Verify Live (1 Command)
 
@@ -86,7 +86,7 @@ python verify_live.py --check-apis
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Verified Judgment Preference-Pair Batches (28 Intents, 282 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (29 Intents, 288 Registered Rows)
 
 | Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
@@ -118,3 +118,4 @@ python verify_live.py --check-apis
 | `FACT_CHECK_GENERAL` | 11 | `37a737c8868d...` | `fbc0fcfc-4846-4d9d-9f5c-ff4427318df1` | consumer-platform, science-engineering, healthcare-life-sciences |
 | `TEXT_CLASSIFICATION_GENERAL` | 10 | `2f9ae6e1b6d9...` | `87b0669a-5156-49f8-829c-e4edd57046ac` | consumer-platform, business-commerce |
 | `VULNERABILITY_TRIAGE_GENERAL` | 10 | `2bff606413c0...` | `e2d9ce24-236f-44ce-9a85-615a5e65e6ee` | model-economy, web3-defi, exchange |
+| `TRANSACTION_RISK_GENERAL` | 6 | `0bad76bdf40f...` | `42f99963-350d-4580-98f5-8126f8930e45` | stablecoin, mining-and-power, exchange |
