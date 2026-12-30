@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:18:02Z",
+  "generated_at_utc": "2026-12-30T17:28:10Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 27,
-    "judgment_admitted_rows_registered_intents": 272,
-    "judgment_admitted_rows_total": 281,
-    "total_admitted_evalpool_rows": 330,
-    "total_hackathon_eval_submissions": 76
+    "judgment_registered_intents": 28,
+    "judgment_admitted_rows_registered_intents": 282,
+    "judgment_admitted_rows_total": 291,
+    "total_admitted_evalpool_rows": 340,
+    "total_hackathon_eval_submissions": 77
   },
   "truth_sources": [
     {
@@ -1213,6 +1213,29 @@
         "6daaf7ebc3d8d10076cfebd01b19501e40bb1c621fb34cbc21d4170865b9f4c0",
         "ef92fd0f6121a4efa4695835d91d23721b66e4d9f3b18d7a98c641326816c6f6",
         "4e7989cb82812b015877d658ce715aaadc00d5e0c3069e04c20d9b4d05190b5c"
+      ]
+    },
+    {
+      "intent_id": "VULNERABILITY_TRIAGE_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "2bff606413c0b4f610aa47d3c9a35e8b79962978aaef9a40cd7db57043c49504",
+      "submission_id": "e2d9ce24-236f-44ce-9a85-615a5e65e6ee",
+      "missions": [
+        "model-economy",
+        "web3-defi",
+        "exchange"
+      ],
+      "row_hashes": [
+        "2bff606413c0b4f610aa47d3c9a35e8b79962978aaef9a40cd7db57043c49504",
+        "41b44c9a1d565bd0bf731fae58e6190fc229b8db82c12cfa806926e543d08664",
+        "4932e6cf126235920ea4c1a0dd0a2224a8e2f4f596e917494a3204cc2a703586",
+        "7c77917ddd68dd59d6e695817dbcc486c3649aca67d4513fa1db60adc1479c54",
+        "472efd0b70bb4d0e8959b5843ef4a72e60c790ca7414fa4a1eac5334ca301b4d",
+        "4fa6dbb89f3ae7b1ee2caec2675a54059a9da991fac1bd5b95d27c264d160a6f",
+        "b0bf4af2cbbfa6beb66fab7d49b3418592488ab33f0b297a4ef0fd4b50aa09b7",
+        "8b6773879f697cc4191a5725c3b287448bb7d0481cfab3415ed6fcbe6eaf38e1",
+        "31906a0184c8ffb2b909a52c4bcffcc945eab86d2450fad53760a693ca9e8b20",
+        "dea68e19df3f82b4e57f841279d6635bc198664ba635277b5096eec41d57dd0c"
       ]
     }
   ],
