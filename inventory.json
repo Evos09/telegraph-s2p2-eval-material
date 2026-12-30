@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T14:00:38Z",
+  "generated_at_utc": "2026-12-30T16:50:48Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 12,
-    "judgment_admitted_rows_registered_intents": 123,
-    "judgment_admitted_rows_total": 132,
-    "total_admitted_evalpool_rows": 181,
-    "total_hackathon_eval_submissions": 61
+    "judgment_registered_intents": 16,
+    "judgment_admitted_rows_registered_intents": 158,
+    "judgment_admitted_rows_total": 167,
+    "total_admitted_evalpool_rows": 216,
+    "total_hackathon_eval_submissions": 65
   },
   "truth_sources": [
     {
@@ -877,6 +877,90 @@
         "e4d46a474b9ab9b71155b63116ae9012dc59c60f3f0e0fbed1dcfd1cedd136c8",
         "53cfc522607a8506ac6d59887aab3502d69a366ee9704ecdc312562650c4f774",
         "6c24e757c3ea8e48181f2f19ee4c4b1a66d7358375b8667e88b50fdfdc2e0d7a"
+      ]
+    },
+    {
+      "intent_id": "LANGUAGE_TRANSLATION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "a5ed19187b33f824c912dd20b5a5ef057ca37559d25c8747c7059cffde239e5f",
+      "submission_id": "88946506-4708-48cd-a893-009608c94c34",
+      "missions": [
+        "consumer-platform",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "a5ed19187b33f824c912dd20b5a5ef057ca37559d25c8747c7059cffde239e5f",
+        "ea2285a90873bad9e98bff6356d0547be0954cef3d283188006dae16902f0d0f",
+        "0edf023244200ca3d1d61b0050c306788e69cb6a70807aa4ce86857ec80cd7dd",
+        "41a6b9d747f18d2f8460bdf04e0d5149d2c63fcad4c2feaa1c8a570182639961",
+        "0cd7c39ff602fb5842ed107e37c54a1217da90b9357a14b12d82f58010bae4e4",
+        "2d47b182dd27ec4da8b513d1d2666eae61fefc21f60bcf024de10351ed20fd87",
+        "9c854ba6df1d94a13fca0496746d3e62b828d3163585cafc8c519b8c67dd36aa",
+        "e9e8b00276a6fbc4c0a8efdcc2355b88cff5d6decf4f7e4f1c60f85527a313c5",
+        "0c5bdefe809e9aa0e1950ce57fdb9b89416e01a645a2359b30fe1a3cb89857ab",
+        "b1bce928e478c2a77e9d9d02457b4ff4d21eb1a6bd7bb85c4f11af90ea1d1f14"
+      ]
+    },
+    {
+      "intent_id": "CONTENT_EXTRACTION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "4d24ee7346018564e998a27bd3ec2fbfec816f75956f5e882f47ee008a63eff8",
+      "submission_id": "3483e4c0-3d89-4982-bb6c-4862f9a05d73",
+      "missions": [
+        "business-commerce",
+        "autonomous-systems"
+      ],
+      "row_hashes": [
+        "4d24ee7346018564e998a27bd3ec2fbfec816f75956f5e882f47ee008a63eff8",
+        "c0448982e505fd7a6c333a97d1fe1d97719efa1bf96aefd305135f67363bfba2",
+        "e749b71da7858e8e1da259a5f62d2af8610232d489108155f4c23527be12b4be",
+        "353434d771159615613c21dcc3f4850909a99af6d9d8245935e93e114ef8d9fb",
+        "54d18a912bc196f842ce125e61dac3c87d84a7c978d0fc4864e34a4e220c7637",
+        "54a91a67e3834a7757304f502a71615438384499ceed7e7f7c2a6bbadc76b0fa",
+        "b65102f35135ef65abfc699d23a0e000401107b016b7a438a4b1de504630ee92",
+        "685dbd0d2b21290f4caf25f0d15cc93fae1b5ce21897c17bd5db50c664773bf5",
+        "6d5d237227ebdf8ab0e2a4c9568aa57c1148e4d7249ab72015633559d4e9de6c",
+        "50c0f8554ae67a9bfedd10918cbcdea2f935774cb61b5419b6718970eb758075"
+      ]
+    },
+    {
+      "intent_id": "CONTENT_MODERATION_GENERAL",
+      "admitted_count": 8,
+      "anchor_row_hash": "a0ea31b25ea33b9378e86d71d390b78c0a4ccaa20221b41b15d5cc8a563ba552",
+      "submission_id": "87fb4184-db18-4824-b437-5d4d347cf4ea",
+      "missions": [
+        "consumer-platform",
+        "legal"
+      ],
+      "row_hashes": [
+        "a0ea31b25ea33b9378e86d71d390b78c0a4ccaa20221b41b15d5cc8a563ba552",
+        "17f77ae1f59a98d839d0646a1b9ce61f87a61050fedd84a49737a3b6eca078d2",
+        "dcfa10cde5d8a0e753f47d005dcbfb825b44ed25ccbaacc94762eec6647966df",
+        "d04b33977d649de6e004fce8a8da375012205d26bc8dc50efae7cac90cb5cf81",
+        "1b83855a5fa8a3b33636395a985f8c4fc87c760da4565b013fa426f1dcbd00c4",
+        "2508d7f2fd03e09b7c7a3017f1fdd90915d9f47b8b55f0d7c2ed6091082a856d",
+        "312601d3c7b5b6f1eb9b43340ff7921ed88c8ae6bb0b6443abe02bbce71cd444",
+        "ff1b7fd482297784531d38e5651b0fdefcbe4b03440e8b3ffcf5788426c55355"
+      ]
+    },
+    {
+      "intent_id": "AGENT_TASK_GENERAL",
+      "admitted_count": 7,
+      "anchor_row_hash": "a72cfb9cd987a6188be9867123111e1d14fa9bd48dfc9a8955c6b853eefc74c4",
+      "submission_id": "b5976e88-1b74-4c4c-8a9c-67eb51ac9436",
+      "missions": [
+        "personal-agent",
+        "autonomous-systems",
+        "model-economy"
+      ],
+      "row_hashes": [
+        "a72cfb9cd987a6188be9867123111e1d14fa9bd48dfc9a8955c6b853eefc74c4",
+        "d64e0d862efa2868d018876eac0e0459345fa931565cdd377eae2131812f111e",
+        "e086fbca57b986dfd5c9b72aebb2ac84d29462496fbbbdb221f516f0da19709d",
+        "bfae7dfab31c00605904e122f6adee85386c9f9789f2bca1e4d8556414c331e0",
+        "4cd670b2678e60bc7bd8be2c030e3bf603345fa023368bc12824a39a9af6f672",
+        "8bd247a8349ab9562160fe928f96ec846178aa6e2c523a7b0bb9b61c273462a4",
+        "315a9b9de53862fd8f755b7eb4d4a655e71e59b9e1396ee9c81892f65a1c7ef5"
       ]
     }
   ],

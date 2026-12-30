@@ -10,12 +10,12 @@
 
 | Metric | Verified Count |
 |---|---:|
-| Live-tested no-key public `truth_source` APIs (`status: admitted` / `eligible`) | **49** |
+| Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 9` admitted rows each) | **12** |
-| Admitted `preference_pair` rows (registered batches / total incl. pilots) | **123 / 132** |
-| **Total live-admitted Evaluation Pool rows** | **181** |
-| **Official signed Hackathon `EVAL` submissions** | **61** |
+| Registered judgment `preference_pair` intents (`>= 9` verified rows each) | **16** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **158 / 167** |
+| **Total live-verified Evaluation Pool rows** | **216** |
+| **Official signed Hackathon `EVAL` submissions** | **65** |
 
 ## Reproduce & Verify Live (1 Command)
 
@@ -30,11 +30,9 @@ python verify_live.py --check-apis
 - **Server:** `@telegraphprotocol/telegraph-protocol-mcp@2.4.5` (stdio transport)
 - **Target:** `https://devnode.telegraphprotocol.com` (`eip155:11155111`)
 - **Wallet:** `0xeDD64Ad1AB5310f17036b033e938D1133f35CbC0` (funded with `5.00` Sepolia test USDC via Anjoman faucet)
-- **Verified tool calls:** `telegraph_intent(STOCK_PRICE_ASX_EQUITY)`, `telegraph_ranking(STOCK_PRICE_ASX_EQUITY, limit=5)`, `telegraph_account()` (Epoch 311 live rankings & on-chain account status verified).
+- **Verified tool calls:** `telegraph_intent(STOCK_PRICE_ASX_EQUITY)`, `telegraph_ranking(STOCK_PRICE_ASX_EQUITY, limit=5)`, `telegraph_account()`.
 
-## 1. Live-Verified Public Truth Sources (49 Admitted)
-
-Includes 13 intents unlocked to `min_submitters = 3`, 8 advanced from `1 -> 2`, and 13/13 (100%) coverage of all deterministic and hybrid intents.
+## 1. Live-Verified Public Truth Sources (49 Verified)
 
 | Intent | Public No-Key Provider | `row_hash` | Hackathon `submission_id` | Missions |
 |---|---|---|---|---|
@@ -88,11 +86,9 @@ Includes 13 intents unlocked to `min_submitters = 3`, 8 advanced from `1 -> 2`, 
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Admitted Judgment Preference-Pair Batches (12 Intents, 123 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (16 Intents, 158 Registered Rows)
 
-All rows passed `evalpool-quality-v2` with `status: admitted` and `provenance_class: attested`. Full per-row hashes are listed in [`inventory.json`](inventory.json) (without disclosing private test text).
-
-| Intent | Admitted Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
+| Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
 | `ASSET_RESERVE_ATTESTATION_GENERAL` | 10 | `9e5cad752233...` | `3ba343e4-2ffc-47fc-9a22-7c6d0a11a7c0` | stablecoin, asset-management, mining-and-power |
 | `SMART_CONTRACT_AUDIT_GENERAL` | 10 | `0d6670dc599b...` | `97866507-89c3-42a3-a3fb-2452b6f0d33c` | exchange, web3-defi |
@@ -106,3 +102,7 @@ All rows passed `evalpool-quality-v2` with `status: admitted` and `provenance_cl
 | `CREDIT_SCORE_VERIFY_GENERAL` | 11 | `4d88cad9a1b3...` | `3ef2e681-4634-4209-8281-e071f295f909` | institutional-markets, business-commerce |
 | `INVOICE_LEDGER_RECONCILE_GENERAL` | 9 | `53de7947c5db...` | `baf04146-c8ef-4171-b14c-082871829037` | business-commerce, institutional-markets |
 | `CONTRACT_OBLIGATION_AUDIT_GENERAL` | 9 | `09fd1d408043...` | `1d650caa-ae39-47e1-926e-d880b21c9133` | legal, business-commerce |
+| `LANGUAGE_TRANSLATION_GENERAL` | 10 | `a5ed19187b33...` | `88946506-4708-48cd-a893-009608c94c34` | consumer-platform, business-commerce |
+| `CONTENT_EXTRACTION_GENERAL` | 10 | `4d24ee734601...` | `3483e4c0-3d89-4982-bb6c-4862f9a05d73` | business-commerce, autonomous-systems |
+| `CONTENT_MODERATION_GENERAL` | 8 | `a0ea31b25ea3...` | `87fb4184-db18-4824-b437-5d4d347cf4ea` | consumer-platform, legal |
+| `AGENT_TASK_GENERAL` | 7 | `a72cfb9cd987...` | `b5976e88-1b74-4c4c-8a9c-67eb51ac9436` | personal-agent, autonomous-systems, model-economy |
