@@ -12,10 +12,10 @@
 |---|---:|
 | Live-tested no-key public `truth_source` APIs (`status: eligible` / `admitted`) | **49** |
 | Network intents unlocked across `min_submitters = 3` (`ts_sub: 2 -> 3`) | **13** |
-| Registered judgment `preference_pair` intents (`>= 9` verified rows each) | **16** |
-| Verified `preference_pair` rows (registered batches / total incl. pilots) | **158 / 167** |
-| **Total live-verified Evaluation Pool rows** | **216** |
-| **Official signed Hackathon `EVAL` submissions** | **65** |
+| Registered judgment `preference_pair` intents (`>= 9` verified rows each) | **22** |
+| Verified `preference_pair` rows (registered batches / total incl. pilots) | **224 / 233** |
+| **Total live-verified Evaluation Pool rows** | **282** |
+| **Official signed Hackathon `EVAL` submissions** | **71** |
 
 ## Reproduce & Verify Live (1 Command)
 
@@ -86,7 +86,7 @@ python verify_live.py --check-apis
 | `FX_NOW_SEK` | None | `c6b2f3bed8d9...` | `0b4199c0-a94c-4e37-b98d-fd22a0c9b708` | institutional-markets, business-commerce |
 | `ACADEMIC_SEARCH_GENERAL` | None | `951f1ad765d8...` | `0e69c204-d777-45d9-aa30-4799e1b8f9a2` | science-engineering, healthcare-life-sciences |
 
-## 2. Verified Judgment Preference-Pair Batches (16 Intents, 158 Registered Rows)
+## 2. Verified Judgment Preference-Pair Batches (22 Intents, 224 Registered Rows)
 
 | Intent | Verified Rows | Anchor `row_hash` | Hackathon `submission_id` | Missions |
 |---|---:|---|---|---|
@@ -104,5 +104,11 @@ python verify_live.py --check-apis
 | `CONTRACT_OBLIGATION_AUDIT_GENERAL` | 9 | `09fd1d408043...` | `1d650caa-ae39-47e1-926e-d880b21c9133` | legal, business-commerce |
 | `LANGUAGE_TRANSLATION_GENERAL` | 10 | `a5ed19187b33...` | `88946506-4708-48cd-a893-009608c94c34` | consumer-platform, business-commerce |
 | `CONTENT_EXTRACTION_GENERAL` | 10 | `4d24ee734601...` | `3483e4c0-3d89-4982-bb6c-4862f9a05d73` | business-commerce, autonomous-systems |
-| `CONTENT_MODERATION_GENERAL` | 8 | `a0ea31b25ea3...` | `87fb4184-db18-4824-b437-5d4d347cf4ea` | consumer-platform, legal |
-| `AGENT_TASK_GENERAL` | 7 | `a72cfb9cd987...` | `b5976e88-1b74-4c4c-8a9c-67eb51ac9436` | personal-agent, autonomous-systems, model-economy |
+| `CONTENT_MODERATION_GENERAL` | 10 | `a0ea31b25ea3...` | `87fb4184-db18-4824-b437-5d4d347cf4ea` | consumer-platform, legal |
+| `AGENT_TASK_GENERAL` | 10 | `a72cfb9cd987...` | `b5976e88-1b74-4c4c-8a9c-67eb51ac9436` | personal-agent, autonomous-systems, model-economy |
+| `FRAUD_RISK_GENERAL` | 8 | `b4b54450c94c...` | `36479e54-f437-44ee-97f5-bd5c71e199da` | exchange, stablecoin, business-commerce |
+| `LLM_OUTPUT_EVALUATION_GENERAL` | 11 | `198d9648a276...` | `72c6b9dc-5c6f-45b8-8186-b1a336a3b029` | model-economy, science-engineering |
+| `EMAIL_SECURITY_GENERAL` | 9 | `11b7a801ad9b...` | `a211b7e7-f9a5-458f-a8ea-234059b3f572` | business-commerce, consumer-platform |
+| `SENTIMENT_ANALYSIS_GENERAL` | 11 | `a9dac5dd5a8d...` | `f2c2617c-041a-4293-9606-506037450fc0` | exchange, institutional-markets, consumer-platform |
+| `CUSTOMER_TICKET_RESOLUTION_GENERAL` | 11 | `a5e90681097f...` | `905415ef-9c83-4228-b379-0d0b74c7fcb0` | consumer-platform, consumer-automation, business-commerce |
+| `FARE_RULE_VERIFY_GENERAL` | 11 | `eba1ac893d77...` | `fa1b6818-79f8-4ae0-84d0-d7c275789b5c` | consumer-platform, consumer-automation |
