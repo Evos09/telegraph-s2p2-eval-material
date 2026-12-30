@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:28:45Z",
+  "generated_at_utc": "2026-12-30T18:03:05Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 29,
-    "judgment_admitted_rows_registered_intents": 288,
-    "judgment_admitted_rows_total": 297,
-    "total_admitted_evalpool_rows": 346,
-    "total_hackathon_eval_submissions": 78
+    "judgment_registered_intents": 35,
+    "judgment_admitted_rows_registered_intents": 348,
+    "judgment_admitted_rows_total": 357,
+    "total_admitted_evalpool_rows": 406,
+    "total_hackathon_eval_submissions": 84
   },
   "truth_sources": [
     {
@@ -1255,6 +1255,143 @@
         "d3d27a8f1cc4f48f1390978dd0ce342cb72b9580e7919068163a4d3703c390a5",
         "8d33c47664b63b99344b5c928ccea0a760900c7de7989249999909d980e16edf",
         "7fb413b3e7e1d2067a1137758faf07a649dda0397e67b02046a42fe4b8b9fc1f"
+      ]
+    },
+    {
+      "intent_id": "TASK_COMPLETION_GENERAL",
+      "admitted_count": 8,
+      "anchor_row_hash": "b1c18092e87921294dc9edd48e99763c6e302a6eaad77ceddf17b12b3fc49989",
+      "submission_id": "8375269f-ed67-4b88-8e91-cbd9f8b6d11e",
+      "missions": [
+        "autonomous-systems",
+        "personal-agent",
+        "consumer-automation"
+      ],
+      "row_hashes": [
+        "b1c18092e87921294dc9edd48e99763c6e302a6eaad77ceddf17b12b3fc49989",
+        "47d1530944578b0ecb6438376af78b73566c3d0f932ddf5588a8c43e4234d5ab",
+        "059fe56cf1716291877d6011dc178db641ba131a0949f84fdfd6906da4489118",
+        "5bb50da2561faf611b640ac80a7d91ab6e41356228b1bb2ee138f5c7fbd720f3",
+        "4163a1a49a667f37754932705f7bed19ab47dde6c9f0f62418623ea5763f54ad",
+        "0a2738a6a9ecd98e6133b6400cfb4ef5925b276173ff824540baf620f6815fcf",
+        "476df3c8eb82212b34ea76bccadf3fc65e0b005b3517782a7e3c98e4a200afb6",
+        "38a5fa3c4a936e80654c0125980e82416bd51ec723eeaa3f687edb633870eeb0"
+      ]
+    },
+    {
+      "intent_id": "TEXT_AUTHENTICITY_CHECK_GENERAL",
+      "admitted_count": 6,
+      "anchor_row_hash": "96e18d428d6d41aec6bc427d00b9460101a6162e24f358d790620547ef3b7627",
+      "submission_id": "fbd2001a-7c09-47bf-98bf-f6ca643a06f6",
+      "missions": [
+        "conflict-intelligence",
+        "legal",
+        "consumer-platform"
+      ],
+      "row_hashes": [
+        "96e18d428d6d41aec6bc427d00b9460101a6162e24f358d790620547ef3b7627",
+        "dc60bf3aa2e2297399a13785639322ce1cb13485b1e81966165250a78a82ef9c",
+        "8d234ec88f68b05e0c6308ebc9704e873b3c965814bbedc14ea8d1f9a856b470",
+        "64239edfe64d7d3bc2f874dbbe050233ec68fe351e66df87d082e92db45b4350",
+        "6673355c4df90f8efb2a9f485a41b0b9357adcd8435609ab209690c272130a0a",
+        "8b93d088ec34974b13fe427e26711e598f36f8602a736ec54e6aec32a35039c9"
+      ]
+    },
+    {
+      "intent_id": "KEYWORD_EXTRACTION_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "3beb7e7928094b4c4117eed2ede08a6f092f94ec04edc5947b1e07edc72fb535",
+      "submission_id": "2cdb9f1b-158d-464d-baed-d67facc2c23b",
+      "missions": [
+        "healthcare-life-sciences",
+        "science-engineering",
+        "business-commerce"
+      ],
+      "row_hashes": [
+        "3beb7e7928094b4c4117eed2ede08a6f092f94ec04edc5947b1e07edc72fb535",
+        "ffd63aa5236cd6f1b66b8c204f90363ee36d3dc756dfa5275be0f277578db6a6",
+        "47beca11fdd5a67c083d87ff1ca6634b3eaf37adf76ef503fb04ab021a23ed9d",
+        "3576f4a39e76c57e5663afae327383e8dbf2de4e61beee7b8934096af60498f2",
+        "62b1544cdbde5186a686a69325ea74ae023c0808605768ab6b367d8dc40043c4",
+        "1d6d14976f9fcd0c9c49f1b4fef19f33c51708a9485ca7bc1f6322620a06ee39",
+        "49a8969d2da466b2b418c28885ecc3b704ae329be97fbd964d6cce58a7a09679",
+        "f866368f43fec3778b2efd15fc0f5dad55b9194c39c5200260c80c8aecb97af8",
+        "1bb0e2d075bd2a4d3a92ac63a9fde3911b02f00264f08f39778d3e5a0cc4eb79",
+        "e40d7ec0631c6c9ae9bb43b8e0a757cc453712520618805d47c7047f14c35492",
+        "b98b8d34486f728c2ab2d35e6fa1dff637a24721b76ab12d58e40b0bdce87fb7"
+      ]
+    },
+    {
+      "intent_id": "RESEARCH_SYNTHESIS_GENERAL",
+      "admitted_count": 11,
+      "anchor_row_hash": "c1f5f3039c4c37cc9dfad939f24c439fd72a2186336c5d250d62ea80c76281d6",
+      "submission_id": "09e11e34-1335-4493-b27a-9b1b56112bcd",
+      "missions": [
+        "healthcare-life-sciences",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "c1f5f3039c4c37cc9dfad939f24c439fd72a2186336c5d250d62ea80c76281d6",
+        "d393533ab05368853cdbef2d18ab21e1a324441707ccdbd4ddafe0d4d60b1cc5",
+        "44e9c3e186db472a5e4916374d1369899a2a4a18502639047d348a8cace9eb6d",
+        "314eae032d47aa9103c01384e7ddf027267ddb4dfb1d20931728f6ed86ac11b2",
+        "999c51dc472e3f570a9ae297302c3132b8922a11aa31250980e3c29d4cc58426",
+        "3db174a5183be9a96591e60df4674338c0b06464d10d6fcbb8db7bedbf4a2103",
+        "4b9103f1f75e6c1a471d8c2de16d3e69d898c30084ef23de6496d747e6641726",
+        "5c73c108f02bec2cb36f08ff6556605ea428d5d13474b472f2317ce4498d8506",
+        "f27ed097318e0683105c343e774b7f151b370b6ec6f3c85f83c4e4ca0b2c6371",
+        "388016387190376a5c71ecbc46dda40b052ca4f3f5de9baac5ec32084d1db912",
+        "36c63e89319bdbeaa647631f98ec573d422756f6433b111ace3ff72d87a11240"
+      ]
+    },
+    {
+      "intent_id": "PLAGIARISM_DETECTION_GENERAL",
+      "admitted_count": 12,
+      "anchor_row_hash": "127791395aa0a4f741d394f2624414502a5383cf8e0daaf52a4cd68a4c8a9a35",
+      "submission_id": "6e8f7c33-a95a-483e-8cf4-fa907ed702e7",
+      "missions": [
+        "legal",
+        "consumer-platform",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "127791395aa0a4f741d394f2624414502a5383cf8e0daaf52a4cd68a4c8a9a35",
+        "f3a347bf5215f134471e5a372d9dca235b9d2ddf4b7a42a667266757debcf4e1",
+        "148748685e383fca95eb87dcb70147d843a2bd303147a44a7ead7ab891f63fd3",
+        "c75770036b86ecd1971921ed6649c1b949986ebdf477452f8e2de9c38c883b9c",
+        "21484102f453631acec4df862ad17d582dc2c8b2ad766f3a991879b4228428a1",
+        "e413ea3a325c01776bf63a15e212f25aff1520e04fe5071f1799ab75874705e1",
+        "f93e8cf28fd48ae9fedd61a07102cda810a6f108290fd0a4c7a247e8c7f0455b",
+        "c3cb02b1d047f66771b958de18f2d075e44ac2bfd37943abf22952bd9607ae79",
+        "488f93f361b8312320e12942c27cf98c698e6c7e81eca171d1d3200b78ba7c8f",
+        "78e1be9c1c7ee3a0ea60c195eadfe6e06700d35279cd2c74bd944b7f6bc86509",
+        "1ad970a550e885eb2ffe5766d05ce974a5b227ea61a0d597a10c55824de2e9cf",
+        "43e009e4bdd3d03cffe1ee4ad34e5ee8a74eef61442d3b9e281f355c7b5bbcec"
+      ]
+    },
+    {
+      "intent_id": "TEXT_SUMMARIZATION_GENERAL",
+      "admitted_count": 12,
+      "anchor_row_hash": "df6d7c08d55f001499360b6f1ae51199621c2698b00ac12ada20b6cc0f3dc326",
+      "submission_id": "e1f70213-f39b-4ea0-a20f-9499ff5ee8b6",
+      "missions": [
+        "healthcare-life-sciences",
+        "science-engineering",
+        "legal"
+      ],
+      "row_hashes": [
+        "df6d7c08d55f001499360b6f1ae51199621c2698b00ac12ada20b6cc0f3dc326",
+        "a102f535646c30778d73daeaede6df8213319ad17b3ca1362d540a83fdf90184",
+        "23474e385d8703a7364b5b6ce3bf884c6cb802ac84cc11fcb69920a6c9b5d67a",
+        "51a35f5fa9e1c928d2c7da519b2b3daca6bc2024d7cabe2819a5c6fc9ab1110b",
+        "c642c815afc86e86481c74198840f8b2312d8c2f586f4a8b677f94c4d949fbec",
+        "7d877af1ffa86f67dcb580de98f06a5845bb7b6aa1bafa1ed5dc82486d6e492e",
+        "88f30b2b637ba39106a9c5db3c52bd64a86c8e8c0b0b3c7353e7a60a07575a88",
+        "aa31139e09d6ba47e78632f46bbfd08fe300607412803037dbe0ae6111279475",
+        "488c0495c48d81002fddf84d614f1b1f4f6182ef3b4b20248b9ca4d597ddbdaa",
+        "e1d954c4df4f4f50000878b464485e127f3615874e1b4a9b5dffbcf43d8906d0",
+        "c1909e5ef446f8666df17d1a252558968cfcccbc86c80e40fcb74ef22f2a4748",
+        "f4bd1cff18d1e07512384781d683c2b593130550ed831c3506cad91bc1e6101f"
       ]
     }
   ],
