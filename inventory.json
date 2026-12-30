@@ -5,15 +5,15 @@
   "github_handle": "Evos09",
   "network": "eip155:11155111",
   "node": "https://devnode.telegraphprotocol.com",
-  "generated_at_utc": "2026-12-30T17:11:39Z",
+  "generated_at_utc": "2026-12-30T17:14:44Z",
   "totals": {
     "truth_sources_admitted_and_registered": 49,
     "intents_unlocked_2_to_3": 13,
-    "judgment_registered_intents": 23,
-    "judgment_admitted_rows_registered_intents": 231,
-    "judgment_admitted_rows_total": 240,
-    "total_admitted_evalpool_rows": 289,
-    "total_hackathon_eval_submissions": 72
+    "judgment_registered_intents": 25,
+    "judgment_admitted_rows_registered_intents": 251,
+    "judgment_admitted_rows_total": 260,
+    "total_admitted_evalpool_rows": 309,
+    "total_hackathon_eval_submissions": 74
   },
   "truth_sources": [
     {
@@ -1122,6 +1122,51 @@
         "85e08c72f25c4847bca9b834cb855f086818a4d3d3dc0c5f34d698e9db6a9d62",
         "6bae884715aae618cef013a19e94b537f703ce89aa2f0b01bb18982e1ba9222e",
         "edb51200629ea36dd7d018f49ff114f86dfaebee3df2756c4941f114b98a777c"
+      ]
+    },
+    {
+      "intent_id": "TEXT_GENERATION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "e5cad42e02fbe922ed5bc0fb63f65d2ddc3f36f203ada8837214aa21d2f7dd73",
+      "submission_id": "bc9f4c8d-ff4b-4d4d-b16b-f3e6db821174",
+      "missions": [
+        "consumer-platform",
+        "personal-agent"
+      ],
+      "row_hashes": [
+        "e5cad42e02fbe922ed5bc0fb63f65d2ddc3f36f203ada8837214aa21d2f7dd73",
+        "568382acd4bc9d3bef26621f69eda2dfb53b25c28b253b0beab154bbeb06fff3",
+        "9a642c9d810a4db53ad2c7effabded47afb19c1da1895e7dfe5ba554da6a1112",
+        "b88d21bdcd410afcaacd3db39d101309016e8c48c2ffd186913967a87d083c36",
+        "22440ad699bba6352bc8e8bc9077067a3f8e6c46db0ceba0517455af5a217440",
+        "d6328822df62bab01c6072c8bd675eb546c8c88428a7e79127b92f8e098206b7",
+        "a6c0f7249246b9049c18bda5eb9ee008cab01932ea13da530860829da1992606",
+        "377b7d2ee5e3d4cbd11226b3f8ea89b247e2bfea45bfab65b1d6b2c4444e83e1",
+        "700f56bd85651b0733cd6dbbde75a53100840ffb78f14e80b516215fc1807910",
+        "73100679df7c1638881bf6cdfd714e2edd813eb7cc10c15a7fbf89669eb5b6e5"
+      ]
+    },
+    {
+      "intent_id": "CHAT_COMPLETION_GENERAL",
+      "admitted_count": 10,
+      "anchor_row_hash": "9209f27dc6c00f7023cdaef469bf64a7f03eb1cb75bebacead122ff23140358f",
+      "submission_id": "41c9bb41-e4ed-43ff-a649-a8ecc3578a93",
+      "missions": [
+        "personal-agent",
+        "consumer-platform",
+        "science-engineering"
+      ],
+      "row_hashes": [
+        "9209f27dc6c00f7023cdaef469bf64a7f03eb1cb75bebacead122ff23140358f",
+        "3976a869f36084413c96dd88e0fe3fea1bf597483627b40c5d7e177ded5e256c",
+        "42914d97256f160ac6bd1a5e31cca2b2555b5a8ae936118ce34542082e895df1",
+        "a7893ec4b43168174aea31a7c3e150a900ce2de7dad82b99c4a531697c9cb851",
+        "87b3274ed88ba7458cbb4d44fd70fa19c87c6b788d027d223573aa27f99f9357",
+        "35f2016da0bbc5504fbe19ef9c20268d302a06e9d592bd61908aabc577062e8d",
+        "4b69bf967f8eb2c809ebf47e0fb782119a7503cff82bb9ba391ca3931626b981",
+        "2fdc27ff62cda3d69f6397be03d79dff7632ada2aff92ef4a1dc99b7204e3cd3",
+        "47911bc6c35010bb81516b5539ea321dc79225059f76fd960d6a01fe688ed6ef",
+        "92c7574f5159d9b7e43a3ea838f2b8a5fd20cabea6baff3a00570a838b264b27"
       ]
     }
   ],
